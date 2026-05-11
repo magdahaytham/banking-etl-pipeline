@@ -19,7 +19,8 @@ This project simulates a real-world banking data pipeline that:
 
 ## 🏗️ Architecture
 
-![Architecture Diagram](architecture.png)
+<img width="899" height="728" alt="Screenshot 2026-05-11 102711" src="https://github.com/user-attachments/assets/0dd5a59c-c39c-40af-8850-2d9009d11149" />
+
 
 ### Pipeline Stages:
 
