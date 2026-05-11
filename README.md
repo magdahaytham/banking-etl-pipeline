@@ -35,7 +35,8 @@ This project simulates a real-world banking data pipeline that:
 
 ## ⭐ Star Schema
 
-![Star Schema](star_schema.png)
+<img width="899" height="728" alt="Screenshot 2026-05-11 102711" src="https://github.com/user-attachments/assets/93ed9940-fe01-4044-ac72-27fa037e2986" />
+
 
 | Table                     | Rows   | Description                       |
 | ------------------------- | ------ | --------------------------------- |
