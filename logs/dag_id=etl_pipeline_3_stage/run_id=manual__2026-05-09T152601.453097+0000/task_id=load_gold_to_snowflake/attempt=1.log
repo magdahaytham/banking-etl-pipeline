@@ -1,0 +1,232 @@
+[2026-05-09T15:32:38.819+0000] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2026-05-09T15:32:38.842+0000] {taskinstance.py:2613} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: etl_pipeline_3_stage.load_gold_to_snowflake manual__2026-05-09T15:26:01.453097+00:00 [queued]>
+[2026-05-09T15:32:38.856+0000] {taskinstance.py:2613} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: etl_pipeline_3_stage.load_gold_to_snowflake manual__2026-05-09T15:26:01.453097+00:00 [queued]>
+[2026-05-09T15:32:38.857+0000] {taskinstance.py:2866} INFO - Starting attempt 1 of 2
+[2026-05-09T15:32:38.877+0000] {taskinstance.py:2889} INFO - Executing <Task(BashOperator): load_gold_to_snowflake> on 2026-05-09 15:26:01.453097+00:00
+[2026-05-09T15:32:38.885+0000] {standard_task_runner.py:72} INFO - Started process 717 to run task
+[2026-05-09T15:32:38.891+0000] {standard_task_runner.py:104} INFO - Running: ['***', 'tasks', 'run', 'etl_pipeline_3_stage', 'load_gold_to_snowflake', 'manual__2026-05-09T15:26:01.453097+00:00', '--job-id', '434', '--raw', '--subdir', 'DAGS_FOLDER/etl_pipeline_dag.py', '--cfg-path', '/tmp/tmp5xbj3lv_']
+[2026-05-09T15:32:38.895+0000] {standard_task_runner.py:105} INFO - Job 434: Subtask load_gold_to_snowflake
+[2026-05-09T15:32:38.978+0000] {task_command.py:467} INFO - Running <TaskInstance: etl_pipeline_3_stage.load_gold_to_snowflake manual__2026-05-09T15:26:01.453097+00:00 [running]> on host 68a420b73c54
+[2026-05-09T15:32:39.096+0000] {taskinstance.py:3132} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='bigdata_team' AIRFLOW_CTX_DAG_ID='etl_pipeline_3_stage' AIRFLOW_CTX_TASK_ID='load_gold_to_snowflake' AIRFLOW_CTX_EXECUTION_DATE='2026-05-09T15:26:01.453097+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-05-09T15:26:01.453097+00:00'
+[2026-05-09T15:32:39.098+0000] {taskinstance.py:731} INFO - ::endgroup::
+[2026-05-09T15:32:39.121+0000] {subprocess.py:78} INFO - Tmp dir root location: /tmp
+[2026-05-09T15:32:39.124+0000] {subprocess.py:88} INFO - Running command: ['/usr/bin/bash', '-c', 'docker exec spark-jupyter bash -c "cd /opt/***/spark_jobs && spark-submit --master local[*] --packages net.snowflake:snowflake-jdbc:3.13.33,net.snowflake:spark-snowflake_2.12:3.1.8 l_load.py"']
+[2026-05-09T15:32:39.147+0000] {subprocess.py:99} INFO - Output:
+[2026-05-09T15:32:41.558+0000] {subprocess.py:106} INFO - :: loading settings :: url = jar:file:/usr/local/spark-3.5.0-bin-hadoop3/jars/ivy-2.5.1.jar!/org/apache/ivy/core/settings/ivysettings.xml
+[2026-05-09T15:32:41.640+0000] {subprocess.py:106} INFO - Ivy Default Cache set to: /root/.ivy2/cache
+[2026-05-09T15:32:41.642+0000] {subprocess.py:106} INFO - The jars for the packages stored in: /root/.ivy2/jars
+[2026-05-09T15:32:41.649+0000] {subprocess.py:106} INFO - net.snowflake#snowflake-jdbc added as a dependency
+[2026-05-09T15:32:41.650+0000] {subprocess.py:106} INFO - net.snowflake#spark-snowflake_2.12 added as a dependency
+[2026-05-09T15:32:41.658+0000] {subprocess.py:106} INFO - :: resolving dependencies :: org.apache.spark#spark-submit-parent-7ec93197-b1de-45d6-86d6-4e2262676a13;1.0
+[2026-05-09T15:32:41.659+0000] {subprocess.py:106} INFO - 	confs: [default]
+[2026-05-09T15:32:39.296+0000] {subprocess.py:106} INFO - 	found net.snowflake#snowflake-jdbc;3.13.33 in central
+[2026-05-09T15:32:39.328+0000] {subprocess.py:106} INFO - 	found net.snowflake#spark-snowflake_2.12;3.1.8 in central
+[2026-05-09T15:32:39.360+0000] {subprocess.py:106} INFO - 	found net.snowflake#snowflake-jdbc;3.28.0 in central
+[2026-05-09T15:32:39.412+0000] {subprocess.py:106} INFO - 	found org.apache.parquet#parquet-avro;1.15.2 in central
+[2026-05-09T15:32:39.464+0000] {subprocess.py:106} INFO - 	found org.apache.parquet#parquet-column;1.15.2 in central
+[2026-05-09T15:32:39.507+0000] {subprocess.py:106} INFO - 	found org.apache.parquet#parquet-common;1.15.2 in central
+[2026-05-09T15:32:39.554+0000] {subprocess.py:106} INFO - 	found org.apache.parquet#parquet-format-structures;1.15.2 in central
+[2026-05-09T15:32:39.589+0000] {subprocess.py:106} INFO - 	found javax.annotation#javax.annotation-api;1.3.2 in central
+[2026-05-09T15:32:39.616+0000] {subprocess.py:106} INFO - 	found org.slf4j#slf4j-api;1.7.33 in central
+[2026-05-09T15:32:39.643+0000] {subprocess.py:106} INFO - 	found org.apache.parquet#parquet-encoding;1.15.2 in central
+[2026-05-09T15:32:39.673+0000] {subprocess.py:106} INFO - 	found org.apache.parquet#parquet-hadoop;1.15.2 in central
+[2026-05-09T15:32:39.721+0000] {subprocess.py:106} INFO - 	found org.xerial.snappy#snappy-java;1.1.10.7 in central
+[2026-05-09T15:32:39.747+0000] {subprocess.py:106} INFO - 	found io.airlift#aircompressor;2.0.2 in central
+[2026-05-09T15:32:39.766+0000] {subprocess.py:106} INFO - 	found commons-pool#commons-pool;1.6 in central
+[2026-05-09T15:32:39.790+0000] {subprocess.py:106} INFO - 	found com.github.luben#zstd-jni;1.5.6-6 in central
+[2026-05-09T15:32:39.814+0000] {subprocess.py:106} INFO - 	found org.apache.avro#avro;1.11.4 in central
+[2026-05-09T15:32:39.838+0000] {subprocess.py:106} INFO - 	found com.fasterxml.jackson.core#jackson-core;2.14.3 in central
+[2026-05-09T15:32:39.858+0000] {subprocess.py:106} INFO - 	found com.fasterxml.jackson.core#jackson-databind;2.14.3 in central
+[2026-05-09T15:32:39.882+0000] {subprocess.py:106} INFO - 	found com.fasterxml.jackson.core#jackson-annotations;2.14.3 in central
+[2026-05-09T15:32:39.911+0000] {subprocess.py:106} INFO - 	found org.apache.commons#commons-compress;1.26.2 in central
+[2026-05-09T15:32:39.934+0000] {subprocess.py:106} INFO - 	found commons-codec#commons-codec;1.17.0 in central
+[2026-05-09T15:32:39.962+0000] {subprocess.py:106} INFO - 	found commons-io#commons-io;2.16.1 in central
+[2026-05-09T15:32:39.982+0000] {subprocess.py:106} INFO - 	found org.apache.commons#commons-lang3;3.14.0 in central
+[2026-05-09T15:32:40.013+0000] {subprocess.py:106} INFO - 	found org.apache.parquet#parquet-jackson;1.15.2 in central
+[2026-05-09T15:32:41.345+0000] {subprocess.py:106} INFO - downloading https://repo1.maven.org/maven2/net/snowflake/snowflake-jdbc/3.28.0/snowflake-jdbc-3.28.0.jar ...
+[2026-05-09T15:35:03.066+0000] {subprocess.py:106} INFO - 	[SUCCESSFUL ] net.snowflake#snowflake-jdbc;3.28.0!snowflake-jdbc.jar (143007ms)
+[2026-05-09T15:35:03.204+0000] {subprocess.py:106} INFO - downloading https://repo1.maven.org/maven2/org/apache/parquet/parquet-avro/1.15.2/parquet-avro-1.15.2.jar ...
+[2026-05-09T15:35:05.409+0000] {subprocess.py:106} INFO - 	[SUCCESSFUL ] org.apache.parquet#parquet-avro;1.15.2!parquet-avro.jar (2339ms)
+[2026-05-09T15:35:05.532+0000] {subprocess.py:106} INFO - downloading https://repo1.maven.org/maven2/org/apache/parquet/parquet-column/1.15.2/parquet-column-1.15.2.jar ...
+[2026-05-09T15:35:10.015+0000] {subprocess.py:106} INFO - 	[SUCCESSFUL ] org.apache.parquet#parquet-column;1.15.2!parquet-column.jar (4596ms)
+[2026-05-09T15:35:10.129+0000] {subprocess.py:106} INFO - downloading https://repo1.maven.org/maven2/org/apache/parquet/parquet-hadoop/1.15.2/parquet-hadoop-1.15.2.jar ...
+[2026-05-09T15:35:11.887+0000] {subprocess.py:106} INFO - 	[SUCCESSFUL ] org.apache.parquet#parquet-hadoop;1.15.2!parquet-hadoop.jar (1866ms)
+[2026-05-09T15:35:12.005+0000] {subprocess.py:106} INFO - downloading https://repo1.maven.org/maven2/org/apache/parquet/parquet-common/1.15.2/parquet-common-1.15.2.jar ...
+[2026-05-09T15:35:12.273+0000] {subprocess.py:106} INFO - 	[SUCCESSFUL ] org.apache.parquet#parquet-common;1.15.2!parquet-common.jar (379ms)
+[2026-05-09T15:35:12.424+0000] {subprocess.py:106} INFO - downloading https://repo1.maven.org/maven2/org/apache/avro/avro/1.11.4/avro-1.11.4.jar ...
+[2026-05-09T15:35:13.571+0000] {subprocess.py:106} INFO - 	[SUCCESSFUL ] org.apache.avro#avro;1.11.4!avro.jar(bundle) (1296ms)
+[2026-05-09T15:35:13.776+0000] {subprocess.py:106} INFO - downloading https://repo1.maven.org/maven2/org/slf4j/slf4j-api/1.7.33/slf4j-api-1.7.33.jar ...
+[2026-05-09T15:35:13.929+0000] {subprocess.py:106} INFO - 	[SUCCESSFUL ] org.slf4j#slf4j-api;1.7.33!slf4j-api.jar (355ms)
+[2026-05-09T15:35:14.036+0000] {subprocess.py:106} INFO - downloading https://repo1.maven.org/maven2/org/apache/parquet/parquet-encoding/1.15.2/parquet-encoding-1.15.2.jar ...
+[2026-05-09T15:35:15.261+0000] {subprocess.py:106} INFO - 	[SUCCESSFUL ] org.apache.parquet#parquet-encoding;1.15.2!parquet-encoding.jar (1329ms)
+[2026-05-09T15:35:15.380+0000] {subprocess.py:106} INFO - downloading https://repo1.maven.org/maven2/org/apache/parquet/parquet-format-structures/1.15.2/parquet-format-structures-1.15.2.jar ...
+[2026-05-09T15:35:16.665+0000] {subprocess.py:106} INFO - 	[SUCCESSFUL ] org.apache.parquet#parquet-format-structures;1.15.2!parquet-format-structures.jar (1402ms)
+[2026-05-09T15:35:17.035+0000] {subprocess.py:106} INFO - downloading https://repo1.maven.org/maven2/javax/annotation/javax.annotation-api/1.3.2/javax.annotation-api-1.3.2.jar ...
+[2026-05-09T15:35:17.171+0000] {subprocess.py:106} INFO - 	[SUCCESSFUL ] javax.annotation#javax.annotation-api;1.3.2!javax.annotation-api.jar (504ms)
+[2026-05-09T15:35:17.283+0000] {subprocess.py:106} INFO - downloading https://repo1.maven.org/maven2/org/xerial/snappy/snappy-java/1.1.10.7/snappy-java-1.1.10.7.jar ...
+[2026-05-09T15:35:24.063+0000] {subprocess.py:106} INFO - 	[SUCCESSFUL ] org.xerial.snappy#snappy-java;1.1.10.7!snappy-java.jar(bundle) (6889ms)
+[2026-05-09T15:35:24.477+0000] {subprocess.py:106} INFO - downloading https://repo1.maven.org/maven2/io/airlift/aircompressor/2.0.2/aircompressor-2.0.2.jar ...
+[2026-05-09T15:35:24.963+0000] {subprocess.py:106} INFO - 	[SUCCESSFUL ] io.airlift#aircompressor;2.0.2!aircompressor.jar (899ms)
+[2026-05-09T15:35:22.509+0000] {subprocess.py:106} INFO - downloading https://repo1.maven.org/maven2/commons-pool/commons-pool/1.6/commons-pool-1.6.jar ...
+[2026-05-09T15:35:23.190+0000] {subprocess.py:106} INFO - 	[SUCCESSFUL ] commons-pool#commons-pool;1.6!commons-pool.jar (-1775ms)
+[2026-05-09T15:35:23.470+0000] {subprocess.py:106} INFO - downloading https://repo1.maven.org/maven2/com/github/luben/zstd-jni/1.5.6-6/zstd-jni-1.5.6-6.jar ...
+[2026-05-09T15:35:41.024+0000] {subprocess.py:106} INFO - downloading https://repo1.maven.org/maven2/org/apache/commons/commons-compress/1.26.2/commons-compress-1.26.2.jar ...
+[2026-05-09T15:35:42.947+0000] {subprocess.py:106} INFO - 	[SUCCESSFUL ] org.apache.commons#commons-compress;1.26.2!commons-compress.jar (2053ms)
+[2026-05-09T15:35:43.185+0000] {subprocess.py:106} INFO - downloading https://repo1.maven.org/maven2/commons-io/commons-io/2.16.1/commons-io-2.16.1.jar ...
+[2026-05-09T15:35:44.234+0000] {subprocess.py:106} INFO - 	[SUCCESSFUL ] commons-io#commons-io;2.16.1!commons-io.jar (1276ms)
+[2026-05-09T15:35:44.466+0000] {subprocess.py:106} INFO - downloading https://repo1.maven.org/maven2/org/apache/commons/commons-lang3/3.14.0/commons-lang3-3.14.0.jar ...
+[2026-05-09T15:35:45.653+0000] {subprocess.py:106} INFO - 	[SUCCESSFUL ] org.apache.commons#commons-lang3;3.14.0!commons-lang3.jar (1397ms)
+[2026-05-09T15:35:45.805+0000] {subprocess.py:106} INFO - downloading https://repo1.maven.org/maven2/org/apache/parquet/parquet-jackson/1.15.2/parquet-jackson-1.15.2.jar ...
+[2026-05-09T15:35:49.796+0000] {subprocess.py:106} INFO - :: resolution report :: resolve -1597ms :: artifacts dl 189737ms
+[2026-05-09T15:35:49.798+0000] {subprocess.py:106} INFO - 	:: modules in use:
+[2026-05-09T15:35:49.802+0000] {subprocess.py:106} INFO - 	com.fasterxml.jackson.core#jackson-annotations;2.14.3 from central in [default]
+[2026-05-09T15:35:49.804+0000] {subprocess.py:106} INFO - 	com.fasterxml.jackson.core#jackson-core;2.14.3 from central in [default]
+[2026-05-09T15:35:49.805+0000] {subprocess.py:106} INFO - 	com.fasterxml.jackson.core#jackson-databind;2.14.3 from central in [default]
+[2026-05-09T15:35:49.807+0000] {subprocess.py:106} INFO - 	com.github.luben#zstd-jni;1.5.6-6 from central in [default]
+[2026-05-09T15:35:49.814+0000] {subprocess.py:106} INFO - 	commons-codec#commons-codec;1.17.0 from central in [default]
+[2026-05-09T15:35:49.820+0000] {subprocess.py:106} INFO - 	commons-io#commons-io;2.16.1 from central in [default]
+[2026-05-09T15:35:49.826+0000] {subprocess.py:106} INFO - 	commons-pool#commons-pool;1.6 from central in [default]
+[2026-05-09T15:35:49.829+0000] {subprocess.py:106} INFO - 	io.airlift#aircompressor;2.0.2 from central in [default]
+[2026-05-09T15:35:49.830+0000] {subprocess.py:106} INFO - 	javax.annotation#javax.annotation-api;1.3.2 from central in [default]
+[2026-05-09T15:35:49.831+0000] {subprocess.py:106} INFO - 	net.snowflake#snowflake-jdbc;3.28.0 from central in [default]
+[2026-05-09T15:35:49.833+0000] {subprocess.py:106} INFO - 	net.snowflake#spark-snowflake_2.12;3.1.8 from central in [default]
+[2026-05-09T15:35:49.834+0000] {subprocess.py:106} INFO - 	org.apache.avro#avro;1.11.4 from central in [default]
+[2026-05-09T15:35:49.836+0000] {subprocess.py:106} INFO - 	org.apache.commons#commons-compress;1.26.2 from central in [default]
+[2026-05-09T15:35:49.837+0000] {subprocess.py:106} INFO - 	org.apache.commons#commons-lang3;3.14.0 from central in [default]
+[2026-05-09T15:35:49.839+0000] {subprocess.py:106} INFO - 	org.apache.parquet#parquet-avro;1.15.2 from central in [default]
+[2026-05-09T15:35:49.840+0000] {subprocess.py:106} INFO - 	org.apache.parquet#parquet-column;1.15.2 from central in [default]
+[2026-05-09T15:35:49.841+0000] {subprocess.py:106} INFO - 	org.apache.parquet#parquet-common;1.15.2 from central in [default]
+[2026-05-09T15:35:49.843+0000] {subprocess.py:106} INFO - 	org.apache.parquet#parquet-encoding;1.15.2 from central in [default]
+[2026-05-09T15:35:49.844+0000] {subprocess.py:106} INFO - 	org.apache.parquet#parquet-format-structures;1.15.2 from central in [default]
+[2026-05-09T15:35:49.846+0000] {subprocess.py:106} INFO - 	org.apache.parquet#parquet-hadoop;1.15.2 from central in [default]
+[2026-05-09T15:35:49.847+0000] {subprocess.py:106} INFO - 	org.apache.parquet#parquet-jackson;1.15.2 from central in [default]
+[2026-05-09T15:35:49.849+0000] {subprocess.py:106} INFO - 	org.slf4j#slf4j-api;1.7.33 from central in [default]
+[2026-05-09T15:35:49.851+0000] {subprocess.py:106} INFO - 	org.xerial.snappy#snappy-java;1.1.10.7 from central in [default]
+[2026-05-09T15:35:49.853+0000] {subprocess.py:106} INFO - 	:: evicted modules:
+[2026-05-09T15:35:49.854+0000] {subprocess.py:106} INFO - 	net.snowflake#snowflake-jdbc;3.13.33 by [net.snowflake#snowflake-jdbc;3.28.0] in [default]
+[2026-05-09T15:35:49.856+0000] {subprocess.py:106} INFO - 	org.slf4j#slf4j-api;1.7.36 by [org.slf4j#slf4j-api;1.7.33] in [default]
+[2026-05-09T15:35:49.857+0000] {subprocess.py:106} INFO - 	---------------------------------------------------------------------
+[2026-05-09T15:35:49.858+0000] {subprocess.py:106} INFO - 	|                  |            modules            ||   artifacts   |
+[2026-05-09T15:35:49.860+0000] {subprocess.py:106} INFO - 	|       conf       | number| search|dwnlded|evicted|| number|dwnlded|
+[2026-05-09T15:35:49.862+0000] {subprocess.py:106} INFO - 	---------------------------------------------------------------------
+[2026-05-09T15:35:49.863+0000] {subprocess.py:106} INFO - 	|      default     |   25  |   0   |   0   |   2   ||   23  |   16  |
+[2026-05-09T15:35:49.865+0000] {subprocess.py:106} INFO - 	---------------------------------------------------------------------
+[2026-05-09T15:35:49.866+0000] {subprocess.py:106} INFO - 
+[2026-05-09T15:35:49.868+0000] {subprocess.py:106} INFO - :: problems summary ::
+[2026-05-09T15:35:49.869+0000] {subprocess.py:106} INFO - :::: WARNINGS
+[2026-05-09T15:35:49.871+0000] {subprocess.py:106} INFO - 		[FAILED     ] com.github.luben#zstd-jni;1.5.6-6!zstd-jni.jar: Downloaded file size (0) doesn't match expected Content Length (7325504) for https://repo1.maven.org/maven2/com/github/luben/zstd-jni/1.5.6-6/zstd-jni-1.5.6-6.jar. Please retry. (17688ms)
+[2026-05-09T15:35:49.872+0000] {subprocess.py:106} INFO - 
+[2026-05-09T15:35:49.874+0000] {subprocess.py:106} INFO - 		[FAILED     ] com.github.luben#zstd-jni;1.5.6-6!zstd-jni.jar: Downloaded file size (0) doesn't match expected Content Length (7325504) for https://repo1.maven.org/maven2/com/github/luben/zstd-jni/1.5.6-6/zstd-jni-1.5.6-6.jar. Please retry. (17688ms)
+[2026-05-09T15:35:49.875+0000] {subprocess.py:106} INFO - 
+[2026-05-09T15:35:49.877+0000] {subprocess.py:106} INFO - 	==== central: tried
+[2026-05-09T15:35:49.878+0000] {subprocess.py:106} INFO - 
+[2026-05-09T15:35:49.880+0000] {subprocess.py:106} INFO - 	  https://repo1.maven.org/maven2/com/github/luben/zstd-jni/1.5.6-6/zstd-jni-1.5.6-6.jar
+[2026-05-09T15:35:49.881+0000] {subprocess.py:106} INFO - 
+[2026-05-09T15:35:49.883+0000] {subprocess.py:106} INFO - 		[FAILED     ] org.apache.parquet#parquet-jackson;1.15.2!parquet-jackson.jar: Downloaded file size (0) doesn't match expected Content Length (2389994) for https://repo1.maven.org/maven2/org/apache/parquet/parquet-jackson/1.15.2/parquet-jackson-1.15.2.jar. Please retry. (4142ms)
+[2026-05-09T15:35:49.884+0000] {subprocess.py:106} INFO - 
+[2026-05-09T15:35:49.886+0000] {subprocess.py:106} INFO - 		[FAILED     ] org.apache.parquet#parquet-jackson;1.15.2!parquet-jackson.jar: Downloaded file size (0) doesn't match expected Content Length (2389994) for https://repo1.maven.org/maven2/org/apache/parquet/parquet-jackson/1.15.2/parquet-jackson-1.15.2.jar. Please retry. (4142ms)
+[2026-05-09T15:35:49.887+0000] {subprocess.py:106} INFO - 
+[2026-05-09T15:35:49.888+0000] {subprocess.py:106} INFO - 	==== central: tried
+[2026-05-09T15:35:49.890+0000] {subprocess.py:106} INFO - 
+[2026-05-09T15:35:49.891+0000] {subprocess.py:106} INFO - 	  https://repo1.maven.org/maven2/org/apache/parquet/parquet-jackson/1.15.2/parquet-jackson-1.15.2.jar
+[2026-05-09T15:35:49.893+0000] {subprocess.py:106} INFO - 
+[2026-05-09T15:35:49.894+0000] {subprocess.py:106} INFO - 		::::::::::::::::::::::::::::::::::::::::::::::
+[2026-05-09T15:35:49.895+0000] {subprocess.py:106} INFO - 
+[2026-05-09T15:35:49.897+0000] {subprocess.py:106} INFO - 		::              FAILED DOWNLOADS            ::
+[2026-05-09T15:35:49.898+0000] {subprocess.py:106} INFO - 
+[2026-05-09T15:35:49.900+0000] {subprocess.py:106} INFO - 		:: ^ see resolution messages for details  ^ ::
+[2026-05-09T15:35:49.901+0000] {subprocess.py:106} INFO - 
+[2026-05-09T15:35:49.902+0000] {subprocess.py:106} INFO - 		::::::::::::::::::::::::::::::::::::::::::::::
+[2026-05-09T15:35:49.904+0000] {subprocess.py:106} INFO - 
+[2026-05-09T15:35:49.905+0000] {subprocess.py:106} INFO - 		:: com.github.luben#zstd-jni;1.5.6-6!zstd-jni.jar
+[2026-05-09T15:35:49.906+0000] {subprocess.py:106} INFO - 
+[2026-05-09T15:35:49.908+0000] {subprocess.py:106} INFO - 		:: org.apache.parquet#parquet-jackson;1.15.2!parquet-jackson.jar
+[2026-05-09T15:35:49.909+0000] {subprocess.py:106} INFO - 
+[2026-05-09T15:35:49.910+0000] {subprocess.py:106} INFO - 		::::::::::::::::::::::::::::::::::::::::::::::
+[2026-05-09T15:35:49.912+0000] {subprocess.py:106} INFO - 
+[2026-05-09T15:35:49.913+0000] {subprocess.py:106} INFO - 
+[2026-05-09T15:35:49.914+0000] {subprocess.py:106} INFO - 
+[2026-05-09T15:35:49.916+0000] {subprocess.py:106} INFO - :: USE VERBOSE OR DEBUG MESSAGE LEVEL FOR MORE DETAILS
+[2026-05-09T15:35:49.918+0000] {subprocess.py:106} INFO - Exception in thread "main" java.lang.RuntimeException: [download failed: com.github.luben#zstd-jni;1.5.6-6!zstd-jni.jar, download failed: org.apache.parquet#parquet-jackson;1.15.2!parquet-jackson.jar]
+[2026-05-09T15:35:49.920+0000] {subprocess.py:106} INFO - 	at org.apache.spark.deploy.SparkSubmitUtils$.resolveMavenCoordinates(SparkSubmit.scala:1537)
+[2026-05-09T15:35:49.922+0000] {subprocess.py:106} INFO - 	at org.apache.spark.util.DependencyUtils$.resolveMavenDependencies(DependencyUtils.scala:185)
+[2026-05-09T15:35:49.924+0000] {subprocess.py:106} INFO - 	at org.apache.spark.deploy.SparkSubmit.prepareSubmitEnvironment(SparkSubmit.scala:334)
+[2026-05-09T15:35:49.926+0000] {subprocess.py:106} INFO - 	at org.apache.spark.deploy.SparkSubmit.org$apache$spark$deploy$SparkSubmit$$runMain(SparkSubmit.scala:964)
+[2026-05-09T15:35:49.927+0000] {subprocess.py:106} INFO - 	at org.apache.spark.deploy.SparkSubmit.doRunMain$1(SparkSubmit.scala:194)
+[2026-05-09T15:35:49.929+0000] {subprocess.py:106} INFO - 	at org.apache.spark.deploy.SparkSubmit.submit(SparkSubmit.scala:217)
+[2026-05-09T15:35:49.930+0000] {subprocess.py:106} INFO - 	at org.apache.spark.deploy.SparkSubmit.doSubmit(SparkSubmit.scala:91)
+[2026-05-09T15:35:49.932+0000] {subprocess.py:106} INFO - 	at org.apache.spark.deploy.SparkSubmit$$anon$2.doSubmit(SparkSubmit.scala:1120)
+[2026-05-09T15:35:49.933+0000] {subprocess.py:106} INFO - 	at org.apache.spark.deploy.SparkSubmit$.main(SparkSubmit.scala:1129)
+[2026-05-09T15:35:49.935+0000] {subprocess.py:106} INFO - 	at org.apache.spark.deploy.SparkSubmit.main(SparkSubmit.scala)
+[2026-05-09T15:35:49.943+0000] {subprocess.py:110} INFO - Command exited with return code 1
+[2026-05-09T15:35:49.984+0000] {taskinstance.py:3311} ERROR - Task failed with exception
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 767, in _execute_task
+    result = _execute_callable(context=context, **execute_callable_kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 733, in _execute_callable
+    return ExecutionCallableRunner(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/utils/operator_helpers.py", line 252, in run
+    return self.func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/baseoperator.py", line 422, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/operators/bash.py", line 276, in execute
+    raise AirflowException(
+airflow.exceptions.AirflowException: Bash command failed. The command returned a non-zero exit code 1.
+[2026-05-09T15:35:50.012+0000] {taskinstance.py:1225} INFO - Marking task as UP_FOR_RETRY. dag_id=etl_pipeline_3_stage, task_id=load_gold_to_snowflake, run_id=manual__2026-05-09T15:26:01.453097+00:00, execution_date=20260509T152601, start_date=20260509T153238, end_date=20260509T153550
+[2026-05-09T15:35:50.142+0000] {taskinstance.py:340} INFO - ::group::Post task execution logs
+[2026-05-09T15:35:50.144+0000] {standard_task_runner.py:124} ERROR - Failed to execute job 434 for task load_gold_to_snowflake (Bash command failed. The command returned a non-zero exit code 1.; 717)
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/task/task_runner/standard_task_runner.py", line 117, in _start_by_fork
+    ret = args.func(args, dag=self.dag)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/cli/cli_config.py", line 49, in command
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/utils/cli.py", line 116, in wrapper
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/cli/commands/task_command.py", line 483, in task_run
+    task_return_code = _run_task_by_selected_method(args, _dag, ti)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/cli/commands/task_command.py", line 256, in _run_task_by_selected_method
+    return _run_raw_task(args, ti)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/cli/commands/task_command.py", line 341, in _run_raw_task
+    return ti._run_raw_task(
+           ^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/utils/session.py", line 97, in wrapper
+    return func(*args, session=session, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 3005, in _run_raw_task
+    return _run_raw_task(
+           ^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 273, in _run_raw_task
+    TaskInstance._execute_task_with_callbacks(
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 3159, in _execute_task_with_callbacks
+    result = self._execute_task(context, task_orig)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 3183, in _execute_task
+    return _execute_task(self, context, task_orig)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 767, in _execute_task
+    result = _execute_callable(context=context, **execute_callable_kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 733, in _execute_callable
+    return ExecutionCallableRunner(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/utils/operator_helpers.py", line 252, in run
+    return self.func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/baseoperator.py", line 422, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/operators/bash.py", line 276, in execute
+    raise AirflowException(
+airflow.exceptions.AirflowException: Bash command failed. The command returned a non-zero exit code 1.
+[2026-05-09T15:35:50.188+0000] {local_task_job_runner.py:266} INFO - Task exited with return code 1
+[2026-05-09T15:35:50.239+0000] {taskinstance.py:3895} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2026-05-09T15:35:50.243+0000] {local_task_job_runner.py:245} INFO - ::endgroup::

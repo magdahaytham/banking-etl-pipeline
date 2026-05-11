@@ -1,0 +1,424 @@
+[2026-05-09T15:30:50.335+0000] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2026-05-09T15:30:50.356+0000] {taskinstance.py:2613} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: etl_pipeline_3_stage.extract_local_to_hdfs manual__2026-05-09T15:30:46.962942+00:00 [queued]>
+[2026-05-09T15:30:50.367+0000] {taskinstance.py:2613} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: etl_pipeline_3_stage.extract_local_to_hdfs manual__2026-05-09T15:30:46.962942+00:00 [queued]>
+[2026-05-09T15:30:50.368+0000] {taskinstance.py:2866} INFO - Starting attempt 1 of 2
+[2026-05-09T15:30:50.385+0000] {taskinstance.py:2889} INFO - Executing <Task(BashOperator): extract_local_to_hdfs> on 2026-05-09 15:30:46.962942+00:00
+[2026-05-09T15:30:50.392+0000] {standard_task_runner.py:72} INFO - Started process 554 to run task
+[2026-05-09T15:30:50.398+0000] {standard_task_runner.py:104} INFO - Running: ['***', 'tasks', 'run', 'etl_pipeline_3_stage', 'extract_local_to_hdfs', 'manual__2026-05-09T15:30:46.962942+00:00', '--job-id', '429', '--raw', '--subdir', 'DAGS_FOLDER/etl_pipeline_dag.py', '--cfg-path', '/tmp/tmpgmgb0bl5']
+[2026-05-09T15:30:50.403+0000] {standard_task_runner.py:105} INFO - Job 429: Subtask extract_local_to_hdfs
+[2026-05-09T15:30:50.495+0000] {task_command.py:467} INFO - Running <TaskInstance: etl_pipeline_3_stage.extract_local_to_hdfs manual__2026-05-09T15:30:46.962942+00:00 [running]> on host 68a420b73c54
+[2026-05-09T15:30:50.633+0000] {taskinstance.py:3132} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='bigdata_team' AIRFLOW_CTX_DAG_ID='etl_pipeline_3_stage' AIRFLOW_CTX_TASK_ID='extract_local_to_hdfs' AIRFLOW_CTX_EXECUTION_DATE='2026-05-09T15:30:46.962942+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-05-09T15:30:46.962942+00:00'
+[2026-05-09T15:30:50.635+0000] {taskinstance.py:731} INFO - ::endgroup::
+[2026-05-09T15:30:50.664+0000] {subprocess.py:78} INFO - Tmp dir root location: /tmp
+[2026-05-09T15:30:50.667+0000] {subprocess.py:88} INFO - Running command: ['/usr/bin/bash', '-c', 'docker exec spark-jupyter bash -c "cd /opt/***/spark_jobs && spark-submit --master local[*] e_extract.py"']
+[2026-05-09T15:30:50.681+0000] {subprocess.py:99} INFO - Output:
+[2026-05-09T15:30:54.261+0000] {subprocess.py:106} INFO - 26/05/09 15:30:54 INFO SparkContext: Running Spark version 3.5.0
+[2026-05-09T15:30:54.264+0000] {subprocess.py:106} INFO - 26/05/09 15:30:54 INFO SparkContext: OS info Linux, 6.6.87.2-microsoft-standard-WSL2, amd64
+[2026-05-09T15:30:54.265+0000] {subprocess.py:106} INFO - 26/05/09 15:30:54 INFO SparkContext: Java version 17.0.8.1
+[2026-05-09T15:30:54.349+0000] {subprocess.py:106} INFO - 26/05/09 15:30:54 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+[2026-05-09T15:30:54.467+0000] {subprocess.py:106} INFO - 26/05/09 15:30:54 INFO ResourceUtils: ==============================================================
+[2026-05-09T15:30:54.468+0000] {subprocess.py:106} INFO - 26/05/09 15:30:54 INFO ResourceUtils: No custom resources configured for spark.driver.
+[2026-05-09T15:30:54.469+0000] {subprocess.py:106} INFO - 26/05/09 15:30:54 INFO ResourceUtils: ==============================================================
+[2026-05-09T15:30:54.469+0000] {subprocess.py:106} INFO - 26/05/09 15:30:54 INFO SparkContext: Submitted application: Extract_Local_to_HDFS
+[2026-05-09T15:30:54.497+0000] {subprocess.py:106} INFO - 26/05/09 15:30:54 INFO ResourceProfile: Default ResourceProfile created, executor resources: Map(cores -> name: cores, amount: 1, script: , vendor: , memory -> name: memory, amount: 1024, script: , vendor: , offHeap -> name: offHeap, amount: 0, script: , vendor: ), task resources: Map(cpus -> name: cpus, amount: 1.0)
+[2026-05-09T15:30:54.507+0000] {subprocess.py:106} INFO - 26/05/09 15:30:54 INFO ResourceProfile: Limiting resource is cpu
+[2026-05-09T15:30:54.512+0000] {subprocess.py:106} INFO - 26/05/09 15:30:54 INFO ResourceProfileManager: Added ResourceProfile id: 0
+[2026-05-09T15:30:54.582+0000] {subprocess.py:106} INFO - 26/05/09 15:30:54 INFO SecurityManager: Changing view acls to: root
+[2026-05-09T15:30:54.584+0000] {subprocess.py:106} INFO - 26/05/09 15:30:54 INFO SecurityManager: Changing modify acls to: root
+[2026-05-09T15:30:54.585+0000] {subprocess.py:106} INFO - 26/05/09 15:30:54 INFO SecurityManager: Changing view acls groups to:
+[2026-05-09T15:30:54.587+0000] {subprocess.py:106} INFO - 26/05/09 15:30:54 INFO SecurityManager: Changing modify acls groups to:
+[2026-05-09T15:30:54.588+0000] {subprocess.py:106} INFO - 26/05/09 15:30:54 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: root; groups with view permissions: EMPTY; users with modify permissions: root; groups with modify permissions: EMPTY
+[2026-05-09T15:30:54.951+0000] {subprocess.py:106} INFO - 26/05/09 15:30:54 INFO Utils: Successfully started service 'sparkDriver' on port 45019.
+[2026-05-09T15:30:54.993+0000] {subprocess.py:106} INFO - 26/05/09 15:30:54 INFO SparkEnv: Registering MapOutputTracker
+[2026-05-09T15:30:55.049+0000] {subprocess.py:106} INFO - 26/05/09 15:30:55 INFO SparkEnv: Registering BlockManagerMaster
+[2026-05-09T15:30:55.074+0000] {subprocess.py:106} INFO - 26/05/09 15:30:55 INFO BlockManagerMasterEndpoint: Using org.apache.spark.storage.DefaultTopologyMapper for getting topology information
+[2026-05-09T15:30:55.075+0000] {subprocess.py:106} INFO - 26/05/09 15:30:55 INFO BlockManagerMasterEndpoint: BlockManagerMasterEndpoint up
+[2026-05-09T15:30:55.083+0000] {subprocess.py:106} INFO - 26/05/09 15:30:55 INFO SparkEnv: Registering BlockManagerMasterHeartbeat
+[2026-05-09T15:30:55.114+0000] {subprocess.py:106} INFO - 26/05/09 15:30:55 INFO DiskBlockManager: Created local directory at /tmp/blockmgr-6b33adb8-621b-4388-ae4b-2aac91d929cf
+[2026-05-09T15:30:55.134+0000] {subprocess.py:106} INFO - 26/05/09 15:30:55 INFO MemoryStore: MemoryStore started with capacity 434.4 MiB
+[2026-05-09T15:30:55.160+0000] {subprocess.py:106} INFO - 26/05/09 15:30:55 INFO SparkEnv: Registering OutputCommitCoordinator
+[2026-05-09T15:30:55.351+0000] {subprocess.py:106} INFO - 26/05/09 15:30:55 INFO JettyUtils: Start Jetty 0.0.0.0:4040 for SparkUI
+[2026-05-09T15:30:55.466+0000] {subprocess.py:106} INFO - 26/05/09 15:30:55 INFO Utils: Successfully started service 'SparkUI' on port 4040.
+[2026-05-09T15:30:55.629+0000] {subprocess.py:106} INFO - 26/05/09 15:30:55 INFO Executor: Starting executor ID driver on host 4fa6102bee14
+[2026-05-09T15:30:55.630+0000] {subprocess.py:106} INFO - 26/05/09 15:30:55 INFO Executor: OS info Linux, 6.6.87.2-microsoft-standard-WSL2, amd64
+[2026-05-09T15:30:55.631+0000] {subprocess.py:106} INFO - 26/05/09 15:30:55 INFO Executor: Java version 17.0.8.1
+[2026-05-09T15:30:55.644+0000] {subprocess.py:106} INFO - 26/05/09 15:30:55 INFO Executor: Starting executor with user classpath (userClassPathFirst = false): ''
+[2026-05-09T15:30:55.646+0000] {subprocess.py:106} INFO - 26/05/09 15:30:55 INFO Executor: Created or updated repl class loader org.apache.spark.util.MutableURLClassLoader@6070a41f for default.
+[2026-05-09T15:30:55.693+0000] {subprocess.py:106} INFO - 26/05/09 15:30:55 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 39867.
+[2026-05-09T15:30:55.695+0000] {subprocess.py:106} INFO - 26/05/09 15:30:55 INFO NettyBlockTransferService: Server created on 4fa6102bee14:39867
+[2026-05-09T15:30:55.698+0000] {subprocess.py:106} INFO - 26/05/09 15:30:55 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+[2026-05-09T15:30:55.709+0000] {subprocess.py:106} INFO - 26/05/09 15:30:55 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(driver, 4fa6102bee14, 39867, None)
+[2026-05-09T15:30:55.714+0000] {subprocess.py:106} INFO - 26/05/09 15:30:55 INFO BlockManagerMasterEndpoint: Registering block manager 4fa6102bee14:39867 with 434.4 MiB RAM, BlockManagerId(driver, 4fa6102bee14, 39867, None)
+[2026-05-09T15:30:55.717+0000] {subprocess.py:106} INFO - 26/05/09 15:30:55 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(driver, 4fa6102bee14, 39867, None)
+[2026-05-09T15:30:55.724+0000] {subprocess.py:106} INFO - 26/05/09 15:30:55 INFO BlockManager: Initialized BlockManager: BlockManagerId(driver, 4fa6102bee14, 39867, None)
+[2026-05-09T15:30:56.208+0000] {subprocess.py:106} INFO - ============================================================
+[2026-05-09T15:30:56.209+0000] {subprocess.py:106} INFO - 📦 EXTRACT PHASE: Local → HDFS Bronze
+[2026-05-09T15:30:56.210+0000] {subprocess.py:106} INFO - ============================================================
+[2026-05-09T15:30:56.210+0000] {subprocess.py:106} INFO - 
+[2026-05-09T15:30:56.211+0000] {subprocess.py:106} INFO - 📖 Reading from Local storage...
+[2026-05-09T15:30:56.303+0000] {subprocess.py:106} INFO - 26/05/09 15:30:56 INFO SharedState: Setting hive.metastore.warehouse.dir ('null') to the value of spark.sql.warehouse.dir.
+[2026-05-09T15:30:56.315+0000] {subprocess.py:106} INFO - 26/05/09 15:30:56 INFO SharedState: Warehouse path is 'file:/opt/***/spark_jobs/spark-warehouse'.
+[2026-05-09T15:30:57.603+0000] {subprocess.py:106} INFO - 26/05/09 15:30:57 INFO InMemoryFileIndex: It took 67 ms to list leaf files for 1 paths.
+[2026-05-09T15:30:59.398+0000] {subprocess.py:106} INFO - 26/05/09 15:30:59 INFO FileSourceStrategy: Pushed Filters:
+[2026-05-09T15:30:59.411+0000] {subprocess.py:106} INFO - 26/05/09 15:30:59 INFO FileSourceStrategy: Post-Scan Filters:
+[2026-05-09T15:31:00.128+0000] {subprocess.py:106} INFO - 26/05/09 15:31:00 INFO CodeGenerator: Code generated in 244.24499 ms
+[2026-05-09T15:31:00.188+0000] {subprocess.py:106} INFO - 26/05/09 15:31:00 INFO MemoryStore: Block broadcast_0 stored as values in memory (estimated size 199.6 KiB, free 434.2 MiB)
+[2026-05-09T15:31:00.257+0000] {subprocess.py:106} INFO - 26/05/09 15:31:00 INFO MemoryStore: Block broadcast_0_piece0 stored as bytes in memory (estimated size 34.3 KiB, free 434.2 MiB)
+[2026-05-09T15:31:00.263+0000] {subprocess.py:106} INFO - 26/05/09 15:31:00 INFO BlockManagerInfo: Added broadcast_0_piece0 in memory on 4fa6102bee14:39867 (size: 34.3 KiB, free: 434.4 MiB)
+[2026-05-09T15:31:00.267+0000] {subprocess.py:106} INFO - 26/05/09 15:31:00 INFO SparkContext: Created broadcast 0 from count at NativeMethodAccessorImpl.java:0
+[2026-05-09T15:31:00.293+0000] {subprocess.py:106} INFO - 26/05/09 15:31:00 INFO FileSourceScanExec: Planning scan with bin packing, max size: 4194304 bytes, open cost is considered as scanning 4194304 bytes.
+[2026-05-09T15:31:00.478+0000] {subprocess.py:106} INFO - 26/05/09 15:31:00 INFO DAGScheduler: Registering RDD 3 (count at NativeMethodAccessorImpl.java:0) as input to shuffle 0
+[2026-05-09T15:31:00.486+0000] {subprocess.py:106} INFO - 26/05/09 15:31:00 INFO DAGScheduler: Got map stage job 0 (count at NativeMethodAccessorImpl.java:0) with 2 output partitions
+[2026-05-09T15:31:00.487+0000] {subprocess.py:106} INFO - 26/05/09 15:31:00 INFO DAGScheduler: Final stage: ShuffleMapStage 0 (count at NativeMethodAccessorImpl.java:0)
+[2026-05-09T15:31:00.487+0000] {subprocess.py:106} INFO - 26/05/09 15:31:00 INFO DAGScheduler: Parents of final stage: List()
+[2026-05-09T15:31:00.488+0000] {subprocess.py:106} INFO - 26/05/09 15:31:00 INFO DAGScheduler: Missing parents: List()
+[2026-05-09T15:31:00.492+0000] {subprocess.py:106} INFO - 26/05/09 15:31:00 INFO DAGScheduler: Submitting ShuffleMapStage 0 (MapPartitionsRDD[3] at count at NativeMethodAccessorImpl.java:0), which has no missing parents
+[2026-05-09T15:31:00.615+0000] {subprocess.py:106} INFO - 26/05/09 15:31:00 INFO MemoryStore: Block broadcast_1 stored as values in memory (estimated size 18.4 KiB, free 434.2 MiB)
+[2026-05-09T15:31:00.625+0000] {subprocess.py:106} INFO - 26/05/09 15:31:00 INFO MemoryStore: Block broadcast_1_piece0 stored as bytes in memory (estimated size 9.0 KiB, free 434.1 MiB)
+[2026-05-09T15:31:00.627+0000] {subprocess.py:106} INFO - 26/05/09 15:31:00 INFO BlockManagerInfo: Added broadcast_1_piece0 in memory on 4fa6102bee14:39867 (size: 9.0 KiB, free: 434.4 MiB)
+[2026-05-09T15:31:00.628+0000] {subprocess.py:106} INFO - 26/05/09 15:31:00 INFO SparkContext: Created broadcast 1 from broadcast at DAGScheduler.scala:1580
+[2026-05-09T15:31:00.647+0000] {subprocess.py:106} INFO - 26/05/09 15:31:00 INFO DAGScheduler: Submitting 2 missing tasks from ShuffleMapStage 0 (MapPartitionsRDD[3] at count at NativeMethodAccessorImpl.java:0) (first 15 tasks are for partitions Vector(0, 1))
+[2026-05-09T15:31:00.648+0000] {subprocess.py:106} INFO - 26/05/09 15:31:00 INFO TaskSchedulerImpl: Adding task set 0.0 with 2 tasks resource profile 0
+[2026-05-09T15:31:00.697+0000] {subprocess.py:106} INFO - 26/05/09 15:31:00 INFO TaskSetManager: Starting task 0.0 in stage 0.0 (TID 0) (4fa6102bee14, executor driver, partition 0, PROCESS_LOCAL, 8238 bytes)
+[2026-05-09T15:31:00.702+0000] {subprocess.py:106} INFO - 26/05/09 15:31:00 INFO TaskSetManager: Starting task 1.0 in stage 0.0 (TID 1) (4fa6102bee14, executor driver, partition 1, PROCESS_LOCAL, 8238 bytes)
+[2026-05-09T15:31:00.716+0000] {subprocess.py:106} INFO - 26/05/09 15:31:00 INFO Executor: Running task 1.0 in stage 0.0 (TID 1)
+[2026-05-09T15:31:00.718+0000] {subprocess.py:106} INFO - 26/05/09 15:31:00 INFO Executor: Running task 0.0 in stage 0.0 (TID 0)
+[2026-05-09T15:31:00.878+0000] {subprocess.py:106} INFO - 26/05/09 15:31:00 INFO CodeGenerator: Code generated in 25.44135 ms
+[2026-05-09T15:31:00.898+0000] {subprocess.py:106} INFO - 26/05/09 15:31:00 INFO FileScanRDD: Reading File path: file:///opt/***/data/bank_transactions_data_2_augmented_clean_2.csv, range: 4194304-5441166, partition values: [empty row]
+[2026-05-09T15:31:00.899+0000] {subprocess.py:106} INFO - 26/05/09 15:31:00 INFO FileScanRDD: Reading File path: file:///opt/***/data/bank_transactions_data_2_augmented_clean_2.csv, range: 0-4194304, partition values: [empty row]
+[2026-05-09T15:31:00.921+0000] {subprocess.py:106} INFO - 26/05/09 15:31:00 INFO CodeGenerator: Code generated in 15.95682 ms
+[2026-05-09T15:31:01.016+0000] {subprocess.py:106} INFO - 26/05/09 15:31:01 INFO LineRecordReader: Found UTF-8 BOM and skipped it
+[2026-05-09T15:31:01.222+0000] {subprocess.py:106} INFO - 26/05/09 15:31:01 INFO Executor: Finished task 1.0 in stage 0.0 (TID 1). 2014 bytes result sent to driver
+[2026-05-09T15:31:01.243+0000] {subprocess.py:106} INFO - 26/05/09 15:31:01 INFO TaskSetManager: Finished task 1.0 in stage 0.0 (TID 1) in 539 ms on 4fa6102bee14 (executor driver) (1/2)
+[2026-05-09T15:31:01.256+0000] {subprocess.py:106} INFO - 26/05/09 15:31:01 INFO Executor: Finished task 0.0 in stage 0.0 (TID 0). 2014 bytes result sent to driver
+[2026-05-09T15:31:01.267+0000] {subprocess.py:106} INFO - 26/05/09 15:31:01 INFO TaskSetManager: Finished task 0.0 in stage 0.0 (TID 0) in 582 ms on 4fa6102bee14 (executor driver) (2/2)
+[2026-05-09T15:31:01.270+0000] {subprocess.py:106} INFO - 26/05/09 15:31:01 INFO TaskSchedulerImpl: Removed TaskSet 0.0, whose tasks have all completed, from pool
+[2026-05-09T15:31:01.274+0000] {subprocess.py:106} INFO - 26/05/09 15:31:01 INFO DAGScheduler: ShuffleMapStage 0 (count at NativeMethodAccessorImpl.java:0) finished in 0.763 s
+[2026-05-09T15:31:01.276+0000] {subprocess.py:106} INFO - 26/05/09 15:31:01 INFO DAGScheduler: looking for newly runnable stages
+[2026-05-09T15:31:01.277+0000] {subprocess.py:106} INFO - 26/05/09 15:31:01 INFO DAGScheduler: running: Set()
+[2026-05-09T15:31:01.278+0000] {subprocess.py:106} INFO - 26/05/09 15:31:01 INFO DAGScheduler: waiting: Set()
+[2026-05-09T15:31:01.279+0000] {subprocess.py:106} INFO - 26/05/09 15:31:01 INFO DAGScheduler: failed: Set()
+[2026-05-09T15:31:01.368+0000] {subprocess.py:106} INFO - 26/05/09 15:31:01 INFO CodeGenerator: Code generated in 27.03547 ms
+[2026-05-09T15:31:01.426+0000] {subprocess.py:106} INFO - 26/05/09 15:31:01 INFO SparkContext: Starting job: count at NativeMethodAccessorImpl.java:0
+[2026-05-09T15:31:01.432+0000] {subprocess.py:106} INFO - 26/05/09 15:31:01 INFO DAGScheduler: Got job 1 (count at NativeMethodAccessorImpl.java:0) with 1 output partitions
+[2026-05-09T15:31:01.434+0000] {subprocess.py:106} INFO - 26/05/09 15:31:01 INFO DAGScheduler: Final stage: ResultStage 2 (count at NativeMethodAccessorImpl.java:0)
+[2026-05-09T15:31:01.435+0000] {subprocess.py:106} INFO - 26/05/09 15:31:01 INFO DAGScheduler: Parents of final stage: List(ShuffleMapStage 1)
+[2026-05-09T15:31:01.436+0000] {subprocess.py:106} INFO - 26/05/09 15:31:01 INFO DAGScheduler: Missing parents: List()
+[2026-05-09T15:31:01.438+0000] {subprocess.py:106} INFO - 26/05/09 15:31:01 INFO DAGScheduler: Submitting ResultStage 2 (MapPartitionsRDD[6] at count at NativeMethodAccessorImpl.java:0), which has no missing parents
+[2026-05-09T15:31:01.454+0000] {subprocess.py:106} INFO - 26/05/09 15:31:01 INFO MemoryStore: Block broadcast_2 stored as values in memory (estimated size 12.5 KiB, free 434.1 MiB)
+[2026-05-09T15:31:01.458+0000] {subprocess.py:106} INFO - 26/05/09 15:31:01 INFO MemoryStore: Block broadcast_2_piece0 stored as bytes in memory (estimated size 5.9 KiB, free 434.1 MiB)
+[2026-05-09T15:31:01.459+0000] {subprocess.py:106} INFO - 26/05/09 15:31:01 INFO BlockManagerInfo: Added broadcast_2_piece0 in memory on 4fa6102bee14:39867 (size: 5.9 KiB, free: 434.4 MiB)
+[2026-05-09T15:31:01.460+0000] {subprocess.py:106} INFO - 26/05/09 15:31:01 INFO SparkContext: Created broadcast 2 from broadcast at DAGScheduler.scala:1580
+[2026-05-09T15:31:01.463+0000] {subprocess.py:106} INFO - 26/05/09 15:31:01 INFO DAGScheduler: Submitting 1 missing tasks from ResultStage 2 (MapPartitionsRDD[6] at count at NativeMethodAccessorImpl.java:0) (first 15 tasks are for partitions Vector(0))
+[2026-05-09T15:31:01.464+0000] {subprocess.py:106} INFO - 26/05/09 15:31:01 INFO TaskSchedulerImpl: Adding task set 2.0 with 1 tasks resource profile 0
+[2026-05-09T15:31:01.475+0000] {subprocess.py:106} INFO - 26/05/09 15:31:01 INFO TaskSetManager: Starting task 0.0 in stage 2.0 (TID 2) (4fa6102bee14, executor driver, partition 0, NODE_LOCAL, 7615 bytes)
+[2026-05-09T15:31:01.476+0000] {subprocess.py:106} INFO - 26/05/09 15:31:01 INFO Executor: Running task 0.0 in stage 2.0 (TID 2)
+[2026-05-09T15:31:01.548+0000] {subprocess.py:106} INFO - 26/05/09 15:31:01 INFO ShuffleBlockFetcherIterator: Getting 2 (120.0 B) non-empty blocks including 2 (120.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+[2026-05-09T15:31:01.572+0000] {subprocess.py:106} INFO - 26/05/09 15:31:01 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 30 ms
+[2026-05-09T15:31:01.605+0000] {subprocess.py:106} INFO - 26/05/09 15:31:01 INFO CodeGenerator: Code generated in 36.08858 ms
+[2026-05-09T15:31:01.641+0000] {subprocess.py:106} INFO - 26/05/09 15:31:01 INFO Executor: Finished task 0.0 in stage 2.0 (TID 2). 4081 bytes result sent to driver
+[2026-05-09T15:31:01.646+0000] {subprocess.py:106} INFO - 26/05/09 15:31:01 INFO TaskSetManager: Finished task 0.0 in stage 2.0 (TID 2) in 175 ms on 4fa6102bee14 (executor driver) (1/1)
+[2026-05-09T15:31:01.648+0000] {subprocess.py:106} INFO - 26/05/09 15:31:01 INFO TaskSchedulerImpl: Removed TaskSet 2.0, whose tasks have all completed, from pool
+[2026-05-09T15:31:01.650+0000] {subprocess.py:106} INFO - 26/05/09 15:31:01 INFO DAGScheduler: ResultStage 2 (count at NativeMethodAccessorImpl.java:0) finished in 0.198 s
+[2026-05-09T15:31:01.651+0000] {subprocess.py:106} INFO - 26/05/09 15:31:01 INFO DAGScheduler: Job 1 is finished. Cancelling potential speculative or zombie tasks for this job
+[2026-05-09T15:31:01.654+0000] {subprocess.py:106} INFO - 26/05/09 15:31:01 INFO TaskSchedulerImpl: Killing all running tasks in stage 2: Stage finished
+[2026-05-09T15:31:01.657+0000] {subprocess.py:106} INFO - 26/05/09 15:31:01 INFO DAGScheduler: Job 1 finished: count at NativeMethodAccessorImpl.java:0, took 0.228388 s
+[2026-05-09T15:31:01.677+0000] {subprocess.py:106} INFO - ✅ Read 50000 records from Local
+[2026-05-09T15:31:01.679+0000] {subprocess.py:106} INFO - 
+[2026-05-09T15:31:01.681+0000] {subprocess.py:106} INFO - 💾 Writing to HDFS Bronze layer: hdfs://hadoop-namenode:9000/user/***/bronze/
+[2026-05-09T15:31:01.684+0000] {subprocess.py:106} INFO - 26/05/09 15:31:01 INFO BlockManagerInfo: Removed broadcast_1_piece0 on 4fa6102bee14:39867 in memory (size: 9.0 KiB, free: 434.4 MiB)
+[2026-05-09T15:31:01.930+0000] {subprocess.py:106} INFO - 26/05/09 15:31:01 INFO BlockManagerInfo: Removed broadcast_2_piece0 on 4fa6102bee14:39867 in memory (size: 5.9 KiB, free: 434.4 MiB)
+[2026-05-09T15:31:02.265+0000] {subprocess.py:106} INFO - 26/05/09 15:31:02 INFO FileSourceStrategy: Pushed Filters:
+[2026-05-09T15:31:02.266+0000] {subprocess.py:106} INFO - 26/05/09 15:31:02 INFO FileSourceStrategy: Post-Scan Filters:
+[2026-05-09T15:31:02.318+0000] {subprocess.py:106} INFO - 26/05/09 15:31:02 INFO ParquetUtils: Using default output committer for Parquet: org.apache.parquet.hadoop.ParquetOutputCommitter
+[2026-05-09T15:31:02.341+0000] {subprocess.py:106} INFO - 26/05/09 15:31:02 INFO FileOutputCommitter: File Output Committer Algorithm version is 1
+[2026-05-09T15:31:02.342+0000] {subprocess.py:106} INFO - 26/05/09 15:31:02 INFO FileOutputCommitter: FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+[2026-05-09T15:31:02.343+0000] {subprocess.py:106} INFO - 26/05/09 15:31:02 INFO SQLHadoopMapReduceCommitProtocol: Using user defined output committer class org.apache.parquet.hadoop.ParquetOutputCommitter
+[2026-05-09T15:31:02.344+0000] {subprocess.py:106} INFO - 26/05/09 15:31:02 INFO FileOutputCommitter: File Output Committer Algorithm version is 1
+[2026-05-09T15:31:02.344+0000] {subprocess.py:106} INFO - 26/05/09 15:31:02 INFO FileOutputCommitter: FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+[2026-05-09T15:31:02.345+0000] {subprocess.py:106} INFO - 26/05/09 15:31:02 INFO SQLHadoopMapReduceCommitProtocol: Using output committer class org.apache.parquet.hadoop.ParquetOutputCommitter
+[2026-05-09T15:31:02.503+0000] {subprocess.py:106} INFO - 26/05/09 15:31:02 INFO MemoryStore: Block broadcast_3 stored as values in memory (estimated size 199.6 KiB, free 434.0 MiB)
+[2026-05-09T15:31:02.519+0000] {subprocess.py:106} INFO - 26/05/09 15:31:02 INFO MemoryStore: Block broadcast_3_piece0 stored as bytes in memory (estimated size 34.3 KiB, free 433.9 MiB)
+[2026-05-09T15:31:02.520+0000] {subprocess.py:106} INFO - 26/05/09 15:31:02 INFO BlockManagerInfo: Added broadcast_3_piece0 in memory on 4fa6102bee14:39867 (size: 34.3 KiB, free: 434.3 MiB)
+[2026-05-09T15:31:02.521+0000] {subprocess.py:106} INFO - 26/05/09 15:31:02 INFO SparkContext: Created broadcast 3 from parquet at NativeMethodAccessorImpl.java:0
+[2026-05-09T15:31:02.524+0000] {subprocess.py:106} INFO - 26/05/09 15:31:02 INFO FileSourceScanExec: Planning scan with bin packing, max size: 4194304 bytes, open cost is considered as scanning 4194304 bytes.
+[2026-05-09T15:31:02.544+0000] {subprocess.py:106} INFO - 26/05/09 15:31:02 INFO SparkContext: Starting job: parquet at NativeMethodAccessorImpl.java:0
+[2026-05-09T15:31:02.546+0000] {subprocess.py:106} INFO - 26/05/09 15:31:02 INFO DAGScheduler: Got job 2 (parquet at NativeMethodAccessorImpl.java:0) with 2 output partitions
+[2026-05-09T15:31:02.547+0000] {subprocess.py:106} INFO - 26/05/09 15:31:02 INFO DAGScheduler: Final stage: ResultStage 3 (parquet at NativeMethodAccessorImpl.java:0)
+[2026-05-09T15:31:02.548+0000] {subprocess.py:106} INFO - 26/05/09 15:31:02 INFO DAGScheduler: Parents of final stage: List()
+[2026-05-09T15:31:02.549+0000] {subprocess.py:106} INFO - 26/05/09 15:31:02 INFO DAGScheduler: Missing parents: List()
+[2026-05-09T15:31:02.551+0000] {subprocess.py:106} INFO - 26/05/09 15:31:02 INFO DAGScheduler: Submitting ResultStage 3 (MapPartitionsRDD[9] at parquet at NativeMethodAccessorImpl.java:0), which has no missing parents
+[2026-05-09T15:31:02.598+0000] {subprocess.py:106} INFO - 26/05/09 15:31:02 INFO MemoryStore: Block broadcast_4 stored as values in memory (estimated size 215.8 KiB, free 433.7 MiB)
+[2026-05-09T15:31:02.604+0000] {subprocess.py:106} INFO - 26/05/09 15:31:02 INFO MemoryStore: Block broadcast_4_piece0 stored as bytes in memory (estimated size 77.6 KiB, free 433.7 MiB)
+[2026-05-09T15:31:02.608+0000] {subprocess.py:106} INFO - 26/05/09 15:31:02 INFO BlockManagerInfo: Added broadcast_4_piece0 in memory on 4fa6102bee14:39867 (size: 77.6 KiB, free: 434.3 MiB)
+[2026-05-09T15:31:02.609+0000] {subprocess.py:106} INFO - 26/05/09 15:31:02 INFO SparkContext: Created broadcast 4 from broadcast at DAGScheduler.scala:1580
+[2026-05-09T15:31:02.610+0000] {subprocess.py:106} INFO - 26/05/09 15:31:02 INFO DAGScheduler: Submitting 2 missing tasks from ResultStage 3 (MapPartitionsRDD[9] at parquet at NativeMethodAccessorImpl.java:0) (first 15 tasks are for partitions Vector(0, 1))
+[2026-05-09T15:31:02.612+0000] {subprocess.py:106} INFO - 26/05/09 15:31:02 INFO TaskSchedulerImpl: Adding task set 3.0 with 2 tasks resource profile 0
+[2026-05-09T15:31:02.613+0000] {subprocess.py:106} INFO - 26/05/09 15:31:02 INFO TaskSetManager: Starting task 0.0 in stage 3.0 (TID 3) (4fa6102bee14, executor driver, partition 0, PROCESS_LOCAL, 8249 bytes)
+[2026-05-09T15:31:02.614+0000] {subprocess.py:106} INFO - 26/05/09 15:31:02 INFO TaskSetManager: Starting task 1.0 in stage 3.0 (TID 4) (4fa6102bee14, executor driver, partition 1, PROCESS_LOCAL, 8249 bytes)
+[2026-05-09T15:31:02.615+0000] {subprocess.py:106} INFO - 26/05/09 15:31:02 INFO Executor: Running task 0.0 in stage 3.0 (TID 3)
+[2026-05-09T15:31:02.616+0000] {subprocess.py:106} INFO - 26/05/09 15:31:02 INFO Executor: Running task 1.0 in stage 3.0 (TID 4)
+[2026-05-09T15:31:02.689+0000] {subprocess.py:106} INFO - 26/05/09 15:31:02 INFO FileOutputCommitter: File Output Committer Algorithm version is 1
+[2026-05-09T15:31:02.691+0000] {subprocess.py:106} INFO - 26/05/09 15:31:02 INFO FileOutputCommitter: File Output Committer Algorithm version is 1
+[2026-05-09T15:31:02.692+0000] {subprocess.py:106} INFO - 26/05/09 15:31:02 INFO FileOutputCommitter: FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+[2026-05-09T15:31:02.694+0000] {subprocess.py:106} INFO - 26/05/09 15:31:02 INFO FileOutputCommitter: FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+[2026-05-09T15:31:02.695+0000] {subprocess.py:106} INFO - 26/05/09 15:31:02 INFO SQLHadoopMapReduceCommitProtocol: Using user defined output committer class org.apache.parquet.hadoop.ParquetOutputCommitter
+[2026-05-09T15:31:02.695+0000] {subprocess.py:106} INFO - 26/05/09 15:31:02 INFO SQLHadoopMapReduceCommitProtocol: Using user defined output committer class org.apache.parquet.hadoop.ParquetOutputCommitter
+[2026-05-09T15:31:02.697+0000] {subprocess.py:106} INFO - 26/05/09 15:31:02 INFO FileOutputCommitter: File Output Committer Algorithm version is 1
+[2026-05-09T15:31:02.698+0000] {subprocess.py:106} INFO - 26/05/09 15:31:02 INFO FileOutputCommitter: File Output Committer Algorithm version is 1
+[2026-05-09T15:31:02.699+0000] {subprocess.py:106} INFO - 26/05/09 15:31:02 INFO FileOutputCommitter: FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+[2026-05-09T15:31:02.699+0000] {subprocess.py:106} INFO - 26/05/09 15:31:02 INFO FileOutputCommitter: FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+[2026-05-09T15:31:02.700+0000] {subprocess.py:106} INFO - 26/05/09 15:31:02 INFO SQLHadoopMapReduceCommitProtocol: Using output committer class org.apache.parquet.hadoop.ParquetOutputCommitter
+[2026-05-09T15:31:02.701+0000] {subprocess.py:106} INFO - 26/05/09 15:31:02 INFO SQLHadoopMapReduceCommitProtocol: Using output committer class org.apache.parquet.hadoop.ParquetOutputCommitter
+[2026-05-09T15:31:02.702+0000] {subprocess.py:106} INFO - 26/05/09 15:31:02 INFO FileScanRDD: Reading File path: file:///opt/***/data/bank_transactions_data_2_augmented_clean_2.csv, range: 4194304-5441166, partition values: [empty row]
+[2026-05-09T15:31:02.703+0000] {subprocess.py:106} INFO - 26/05/09 15:31:02 INFO CodecConfig: Compression: SNAPPY
+[2026-05-09T15:31:02.803+0000] {subprocess.py:106} INFO - 26/05/09 15:31:02 INFO CodecConfig: Compression: SNAPPY
+[2026-05-09T15:31:02.838+0000] {subprocess.py:106} INFO - 26/05/09 15:31:02 INFO CodeGenerator: Code generated in 108.50323 ms
+[2026-05-09T15:31:02.844+0000] {subprocess.py:106} INFO - 26/05/09 15:31:02 INFO ParquetOutputFormat: ParquetRecordWriter [block size: 134217728b, row group padding size: 8388608b, validating: false]
+[2026-05-09T15:31:02.874+0000] {subprocess.py:106} INFO - 26/05/09 15:31:02 INFO CodecConfig: Compression: SNAPPY
+[2026-05-09T15:31:02.880+0000] {subprocess.py:106} INFO - 26/05/09 15:31:02 INFO CodecConfig: Compression: SNAPPY
+[2026-05-09T15:31:02.881+0000] {subprocess.py:106} INFO - 26/05/09 15:31:02 INFO ParquetOutputFormat: ParquetRecordWriter [block size: 134217728b, row group padding size: 8388608b, validating: false]
+[2026-05-09T15:31:02.884+0000] {subprocess.py:106} INFO - 26/05/09 15:31:02 INFO ParquetWriteSupport: Initialized Parquet WriteSupport with Catalyst schema:
+[2026-05-09T15:31:02.885+0000] {subprocess.py:106} INFO - {
+[2026-05-09T15:31:02.886+0000] {subprocess.py:106} INFO -   "type" : "struct",
+[2026-05-09T15:31:02.886+0000] {subprocess.py:106} INFO -   "fields" : [ {
+[2026-05-09T15:31:02.887+0000] {subprocess.py:106} INFO -     "name" : "TransactionID",
+[2026-05-09T15:31:02.887+0000] {subprocess.py:106} INFO -     "type" : "string",
+[2026-05-09T15:31:02.888+0000] {subprocess.py:106} INFO -     "nullable" : true,
+[2026-05-09T15:31:02.889+0000] {subprocess.py:106} INFO -     "metadata" : { }
+[2026-05-09T15:31:02.889+0000] {subprocess.py:106} INFO -   }, {
+[2026-05-09T15:31:02.890+0000] {subprocess.py:106} INFO -     "name" : "AccountID",
+[2026-05-09T15:31:02.890+0000] {subprocess.py:106} INFO -     "type" : "string",
+[2026-05-09T15:31:02.891+0000] {subprocess.py:106} INFO -     "nullable" : true,
+[2026-05-09T15:31:02.892+0000] {subprocess.py:106} INFO -     "metadata" : { }
+[2026-05-09T15:31:02.892+0000] {subprocess.py:106} INFO -   }, {
+[2026-05-09T15:31:02.893+0000] {subprocess.py:106} INFO -     "name" : "TransactionAmount",
+[2026-05-09T15:31:02.893+0000] {subprocess.py:106} INFO -     "type" : "string",
+[2026-05-09T15:31:02.894+0000] {subprocess.py:106} INFO -     "nullable" : true,
+[2026-05-09T15:31:02.895+0000] {subprocess.py:106} INFO -     "metadata" : { }
+[2026-05-09T15:31:02.895+0000] {subprocess.py:106} INFO -   }, {
+[2026-05-09T15:31:02.896+0000] {subprocess.py:106} INFO -     "name" : "TransactionDate",
+[2026-05-09T15:31:02.896+0000] {subprocess.py:106} INFO -     "type" : "string",
+[2026-05-09T15:31:02.897+0000] {subprocess.py:106} INFO -     "nullable" : true,
+[2026-05-09T15:31:02.897+0000] {subprocess.py:106} INFO -     "metadata" : { }
+[2026-05-09T15:31:02.898+0000] {subprocess.py:106} INFO -   }, {
+[2026-05-09T15:31:02.899+0000] {subprocess.py:106} INFO -     "name" : "TransactionType",
+[2026-05-09T15:31:02.900+0000] {subprocess.py:106} INFO -     "type" : "string",
+[2026-05-09T15:31:02.900+0000] {subprocess.py:106} INFO -     "nullable" : true,
+[2026-05-09T15:31:02.901+0000] {subprocess.py:106} INFO -     "metadata" : { }
+[2026-05-09T15:31:02.901+0000] {subprocess.py:106} INFO -   }, {
+[2026-05-09T15:31:02.902+0000] {subprocess.py:106} INFO -     "name" : "Location",
+[2026-05-09T15:31:02.902+0000] {subprocess.py:106} INFO -     "type" : "string",
+[2026-05-09T15:31:02.903+0000] {subprocess.py:106} INFO -     "nullable" : true,
+[2026-05-09T15:31:02.903+0000] {subprocess.py:106} INFO -     "metadata" : { }
+[2026-05-09T15:31:02.904+0000] {subprocess.py:106} INFO -   }, {
+[2026-05-09T15:31:02.905+0000] {subprocess.py:106} INFO -     "name" : "DeviceID",
+[2026-05-09T15:31:02.905+0000] {subprocess.py:106} INFO -     "type" : "string",
+[2026-05-09T15:31:02.906+0000] {subprocess.py:106} INFO -     "nullable" : true,
+[2026-05-09T15:31:02.906+0000] {subprocess.py:106} INFO -     "metadata" : { }
+[2026-05-09T15:31:02.907+0000] {subprocess.py:106} INFO -   }, {
+[2026-05-09T15:31:02.907+0000] {subprocess.py:106} INFO -     "name" : "IP Address",
+[2026-05-09T15:31:02.908+0000] {subprocess.py:106} INFO -     "type" : "string",
+[2026-05-09T15:31:02.908+0000] {subprocess.py:106} INFO -     "nullable" : true,
+[2026-05-09T15:31:02.909+0000] {subprocess.py:106} INFO -     "metadata" : { }
+[2026-05-09T15:31:02.910+0000] {subprocess.py:106} INFO -   }, {
+[2026-05-09T15:31:02.910+0000] {subprocess.py:106} INFO -     "name" : "MerchantID",
+[2026-05-09T15:31:02.911+0000] {subprocess.py:106} INFO -     "type" : "string",
+[2026-05-09T15:31:02.911+0000] {subprocess.py:106} INFO -     "nullable" : true,
+[2026-05-09T15:31:02.912+0000] {subprocess.py:106} INFO -     "metadata" : { }
+[2026-05-09T15:31:02.912+0000] {subprocess.py:106} INFO -   }, {
+[2026-05-09T15:31:02.913+0000] {subprocess.py:106} INFO -     "name" : "Channel",
+[2026-05-09T15:31:02.913+0000] {subprocess.py:106} INFO -     "type" : "string",
+[2026-05-09T15:31:02.914+0000] {subprocess.py:106} INFO -     "nullable" : true,
+[2026-05-09T15:31:02.914+0000] {subprocess.py:106} INFO -     "metadata" : { }
+[2026-05-09T15:31:02.915+0000] {subprocess.py:106} INFO -   }, {
+[2026-05-09T15:31:02.916+0000] {subprocess.py:106} INFO -     "name" : "CustomerAge",
+[2026-05-09T15:31:02.916+0000] {subprocess.py:106} INFO -     "type" : "string",
+[2026-05-09T15:31:02.917+0000] {subprocess.py:106} INFO -     "nullable" : true,
+[2026-05-09T15:31:02.918+0000] {subprocess.py:106} INFO -     "metadata" : { }
+[2026-05-09T15:31:02.918+0000] {subprocess.py:106} INFO -   }, {
+[2026-05-09T15:31:02.919+0000] {subprocess.py:106} INFO -     "name" : "CustomerOccupation",
+[2026-05-09T15:31:02.919+0000] {subprocess.py:106} INFO -     "type" : "string",
+[2026-05-09T15:31:02.920+0000] {subprocess.py:106} INFO -     "nullable" : true,
+[2026-05-09T15:31:02.920+0000] {subprocess.py:106} INFO -     "metadata" : { }
+[2026-05-09T15:31:02.921+0000] {subprocess.py:106} INFO -   }, {
+[2026-05-09T15:31:02.921+0000] {subprocess.py:106} INFO -     "name" : "TransactionDuration",
+[2026-05-09T15:31:02.922+0000] {subprocess.py:106} INFO -     "type" : "string",
+[2026-05-09T15:31:02.922+0000] {subprocess.py:106} INFO -     "nullable" : true,
+[2026-05-09T15:31:02.923+0000] {subprocess.py:106} INFO -     "metadata" : { }
+[2026-05-09T15:31:02.923+0000] {subprocess.py:106} INFO -   }, {
+[2026-05-09T15:31:02.924+0000] {subprocess.py:106} INFO -     "name" : "LoginAttempts",
+[2026-05-09T15:31:02.924+0000] {subprocess.py:106} INFO -     "type" : "string",
+[2026-05-09T15:31:02.925+0000] {subprocess.py:106} INFO -     "nullable" : true,
+[2026-05-09T15:31:02.925+0000] {subprocess.py:106} INFO -     "metadata" : { }
+[2026-05-09T15:31:02.926+0000] {subprocess.py:106} INFO -   }, {
+[2026-05-09T15:31:02.926+0000] {subprocess.py:106} INFO -     "name" : "AccountBalance",
+[2026-05-09T15:31:02.927+0000] {subprocess.py:106} INFO -     "type" : "string",
+[2026-05-09T15:31:02.928+0000] {subprocess.py:106} INFO -     "nullable" : true,
+[2026-05-09T15:31:02.928+0000] {subprocess.py:106} INFO -     "metadata" : { }
+[2026-05-09T15:31:02.929+0000] {subprocess.py:106} INFO -   } ]
+[2026-05-09T15:31:02.929+0000] {subprocess.py:106} INFO - }
+[2026-05-09T15:31:02.930+0000] {subprocess.py:106} INFO - and corresponding Parquet message type:
+[2026-05-09T15:31:02.930+0000] {subprocess.py:106} INFO - message spark_schema {
+[2026-05-09T15:31:02.931+0000] {subprocess.py:106} INFO -   optional binary TransactionID (STRING);
+[2026-05-09T15:31:02.931+0000] {subprocess.py:106} INFO -   optional binary AccountID (STRING);
+[2026-05-09T15:31:02.932+0000] {subprocess.py:106} INFO -   optional binary TransactionAmount (STRING);
+[2026-05-09T15:31:02.933+0000] {subprocess.py:106} INFO -   optional binary TransactionDate (STRING);
+[2026-05-09T15:31:02.933+0000] {subprocess.py:106} INFO -   optional binary TransactionType (STRING);
+[2026-05-09T15:31:02.934+0000] {subprocess.py:106} INFO -   optional binary Location (STRING);
+[2026-05-09T15:31:02.935+0000] {subprocess.py:106} INFO -   optional binary DeviceID (STRING);
+[2026-05-09T15:31:02.936+0000] {subprocess.py:106} INFO -   optional binary IP Address (STRING);
+[2026-05-09T15:31:02.936+0000] {subprocess.py:106} INFO -   optional binary MerchantID (STRING);
+[2026-05-09T15:31:02.937+0000] {subprocess.py:106} INFO -   optional binary Channel (STRING);
+[2026-05-09T15:31:02.938+0000] {subprocess.py:106} INFO -   optional binary CustomerAge (STRING);
+[2026-05-09T15:31:02.938+0000] {subprocess.py:106} INFO -   optional binary CustomerOccupation (STRING);
+[2026-05-09T15:31:02.941+0000] {subprocess.py:106} INFO -   optional binary TransactionDuration (STRING);
+[2026-05-09T15:31:02.941+0000] {subprocess.py:106} INFO -   optional binary LoginAttempts (STRING);
+[2026-05-09T15:31:02.942+0000] {subprocess.py:106} INFO -   optional binary AccountBalance (STRING);
+[2026-05-09T15:31:02.943+0000] {subprocess.py:106} INFO - }
+[2026-05-09T15:31:02.944+0000] {subprocess.py:106} INFO - 
+[2026-05-09T15:31:02.944+0000] {subprocess.py:106} INFO - 
+[2026-05-09T15:31:02.945+0000] {subprocess.py:106} INFO - 26/05/09 15:31:02 INFO ParquetWriteSupport: Initialized Parquet WriteSupport with Catalyst schema:
+[2026-05-09T15:31:02.945+0000] {subprocess.py:106} INFO - {
+[2026-05-09T15:31:02.946+0000] {subprocess.py:106} INFO -   "type" : "struct",
+[2026-05-09T15:31:02.947+0000] {subprocess.py:106} INFO -   "fields" : [ {
+[2026-05-09T15:31:02.947+0000] {subprocess.py:106} INFO -     "name" : "TransactionID",
+[2026-05-09T15:31:02.948+0000] {subprocess.py:106} INFO -     "type" : "string",
+[2026-05-09T15:31:02.949+0000] {subprocess.py:106} INFO -     "nullable" : true,
+[2026-05-09T15:31:02.949+0000] {subprocess.py:106} INFO -     "metadata" : { }
+[2026-05-09T15:31:02.950+0000] {subprocess.py:106} INFO -   }, {
+[2026-05-09T15:31:02.950+0000] {subprocess.py:106} INFO -     "name" : "AccountID",
+[2026-05-09T15:31:02.951+0000] {subprocess.py:106} INFO -     "type" : "string",
+[2026-05-09T15:31:02.951+0000] {subprocess.py:106} INFO -     "nullable" : true,
+[2026-05-09T15:31:02.952+0000] {subprocess.py:106} INFO -     "metadata" : { }
+[2026-05-09T15:31:02.953+0000] {subprocess.py:106} INFO -   }, {
+[2026-05-09T15:31:02.954+0000] {subprocess.py:106} INFO -     "name" : "TransactionAmount",
+[2026-05-09T15:31:02.954+0000] {subprocess.py:106} INFO -     "type" : "string",
+[2026-05-09T15:31:02.955+0000] {subprocess.py:106} INFO -     "nullable" : true,
+[2026-05-09T15:31:02.956+0000] {subprocess.py:106} INFO -     "metadata" : { }
+[2026-05-09T15:31:02.956+0000] {subprocess.py:106} INFO -   }, {
+[2026-05-09T15:31:02.957+0000] {subprocess.py:106} INFO -     "name" : "TransactionDate",
+[2026-05-09T15:31:02.957+0000] {subprocess.py:106} INFO -     "type" : "string",
+[2026-05-09T15:31:02.958+0000] {subprocess.py:106} INFO -     "nullable" : true,
+[2026-05-09T15:31:02.958+0000] {subprocess.py:106} INFO -     "metadata" : { }
+[2026-05-09T15:31:02.959+0000] {subprocess.py:106} INFO -   }, {
+[2026-05-09T15:31:02.959+0000] {subprocess.py:106} INFO -     "name" : "TransactionType",
+[2026-05-09T15:31:02.960+0000] {subprocess.py:106} INFO -     "type" : "string",
+[2026-05-09T15:31:02.961+0000] {subprocess.py:106} INFO -     "nullable" : true,
+[2026-05-09T15:31:02.961+0000] {subprocess.py:106} INFO -     "metadata" : { }
+[2026-05-09T15:31:02.962+0000] {subprocess.py:106} INFO -   }, {
+[2026-05-09T15:31:02.962+0000] {subprocess.py:106} INFO -     "name" : "Location",
+[2026-05-09T15:31:02.963+0000] {subprocess.py:106} INFO -     "type" : "string",
+[2026-05-09T15:31:02.963+0000] {subprocess.py:106} INFO -     "nullable" : true,
+[2026-05-09T15:31:02.964+0000] {subprocess.py:106} INFO -     "metadata" : { }
+[2026-05-09T15:31:02.965+0000] {subprocess.py:106} INFO -   }, {
+[2026-05-09T15:31:02.965+0000] {subprocess.py:106} INFO -     "name" : "DeviceID",
+[2026-05-09T15:31:02.966+0000] {subprocess.py:106} INFO -     "type" : "string",
+[2026-05-09T15:31:02.967+0000] {subprocess.py:106} INFO -     "nullable" : true,
+[2026-05-09T15:31:02.968+0000] {subprocess.py:106} INFO -     "metadata" : { }
+[2026-05-09T15:31:02.969+0000] {subprocess.py:106} INFO -   }, {
+[2026-05-09T15:31:02.969+0000] {subprocess.py:106} INFO -     "name" : "IP Address",
+[2026-05-09T15:31:02.970+0000] {subprocess.py:106} INFO -     "type" : "string",
+[2026-05-09T15:31:02.971+0000] {subprocess.py:106} INFO -     "nullable" : true,
+[2026-05-09T15:31:02.972+0000] {subprocess.py:106} INFO -     "metadata" : { }
+[2026-05-09T15:31:02.972+0000] {subprocess.py:106} INFO -   }, {
+[2026-05-09T15:31:02.973+0000] {subprocess.py:106} INFO -     "name" : "MerchantID",
+[2026-05-09T15:31:02.974+0000] {subprocess.py:106} INFO -     "type" : "string",
+[2026-05-09T15:31:02.974+0000] {subprocess.py:106} INFO -     "nullable" : true,
+[2026-05-09T15:31:02.975+0000] {subprocess.py:106} INFO -     "metadata" : { }
+[2026-05-09T15:31:02.975+0000] {subprocess.py:106} INFO -   }, {
+[2026-05-09T15:31:02.976+0000] {subprocess.py:106} INFO -     "name" : "Channel",
+[2026-05-09T15:31:02.976+0000] {subprocess.py:106} INFO -     "type" : "string",
+[2026-05-09T15:31:02.977+0000] {subprocess.py:106} INFO -     "nullable" : true,
+[2026-05-09T15:31:02.978+0000] {subprocess.py:106} INFO -     "metadata" : { }
+[2026-05-09T15:31:02.978+0000] {subprocess.py:106} INFO -   }, {
+[2026-05-09T15:31:02.979+0000] {subprocess.py:106} INFO -     "name" : "CustomerAge",
+[2026-05-09T15:31:02.979+0000] {subprocess.py:106} INFO -     "type" : "string",
+[2026-05-09T15:31:02.980+0000] {subprocess.py:106} INFO -     "nullable" : true,
+[2026-05-09T15:31:02.980+0000] {subprocess.py:106} INFO -     "metadata" : { }
+[2026-05-09T15:31:02.981+0000] {subprocess.py:106} INFO -   }, {
+[2026-05-09T15:31:02.981+0000] {subprocess.py:106} INFO -     "name" : "CustomerOccupation",
+[2026-05-09T15:31:02.982+0000] {subprocess.py:106} INFO -     "type" : "string",
+[2026-05-09T15:31:02.983+0000] {subprocess.py:106} INFO -     "nullable" : true,
+[2026-05-09T15:31:02.983+0000] {subprocess.py:106} INFO -     "metadata" : { }
+[2026-05-09T15:31:02.984+0000] {subprocess.py:106} INFO -   }, {
+[2026-05-09T15:31:02.984+0000] {subprocess.py:106} INFO -     "name" : "TransactionDuration",
+[2026-05-09T15:31:02.985+0000] {subprocess.py:106} INFO -     "type" : "string",
+[2026-05-09T15:31:02.985+0000] {subprocess.py:106} INFO -     "nullable" : true,
+[2026-05-09T15:31:02.986+0000] {subprocess.py:106} INFO -     "metadata" : { }
+[2026-05-09T15:31:02.986+0000] {subprocess.py:106} INFO -   }, {
+[2026-05-09T15:31:02.987+0000] {subprocess.py:106} INFO -     "name" : "LoginAttempts",
+[2026-05-09T15:31:02.988+0000] {subprocess.py:106} INFO -     "type" : "string",
+[2026-05-09T15:31:02.988+0000] {subprocess.py:106} INFO -     "nullable" : true,
+[2026-05-09T15:31:02.989+0000] {subprocess.py:106} INFO -     "metadata" : { }
+[2026-05-09T15:31:02.989+0000] {subprocess.py:106} INFO -   }, {
+[2026-05-09T15:31:02.990+0000] {subprocess.py:106} INFO -     "name" : "AccountBalance",
+[2026-05-09T15:31:02.991+0000] {subprocess.py:106} INFO -     "type" : "string",
+[2026-05-09T15:31:02.991+0000] {subprocess.py:106} INFO -     "nullable" : true,
+[2026-05-09T15:31:02.992+0000] {subprocess.py:106} INFO -     "metadata" : { }
+[2026-05-09T15:31:02.993+0000] {subprocess.py:106} INFO -   } ]
+[2026-05-09T15:31:02.993+0000] {subprocess.py:106} INFO - }
+[2026-05-09T15:31:02.994+0000] {subprocess.py:106} INFO - and corresponding Parquet message type:
+[2026-05-09T15:31:02.994+0000] {subprocess.py:106} INFO - message spark_schema {
+[2026-05-09T15:31:02.995+0000] {subprocess.py:106} INFO -   optional binary TransactionID (STRING);
+[2026-05-09T15:31:02.996+0000] {subprocess.py:106} INFO -   optional binary AccountID (STRING);
+[2026-05-09T15:31:02.996+0000] {subprocess.py:106} INFO -   optional binary TransactionAmount (STRING);
+[2026-05-09T15:31:02.997+0000] {subprocess.py:106} INFO -   optional binary TransactionDate (STRING);
+[2026-05-09T15:31:02.997+0000] {subprocess.py:106} INFO -   optional binary TransactionType (STRING);
+[2026-05-09T15:31:02.998+0000] {subprocess.py:106} INFO -   optional binary Location (STRING);
+[2026-05-09T15:31:02.999+0000] {subprocess.py:106} INFO -   optional binary DeviceID (STRING);
+[2026-05-09T15:31:02.999+0000] {subprocess.py:106} INFO -   optional binary IP Address (STRING);
+[2026-05-09T15:31:03.000+0000] {subprocess.py:106} INFO -   optional binary MerchantID (STRING);
+[2026-05-09T15:31:03.000+0000] {subprocess.py:106} INFO -   optional binary Channel (STRING);
+[2026-05-09T15:31:03.001+0000] {subprocess.py:106} INFO -   optional binary CustomerAge (STRING);
+[2026-05-09T15:31:03.002+0000] {subprocess.py:106} INFO -   optional binary CustomerOccupation (STRING);
+[2026-05-09T15:31:03.002+0000] {subprocess.py:106} INFO -   optional binary TransactionDuration (STRING);
+[2026-05-09T15:31:03.003+0000] {subprocess.py:106} INFO -   optional binary LoginAttempts (STRING);
+[2026-05-09T15:31:03.003+0000] {subprocess.py:106} INFO -   optional binary AccountBalance (STRING);
+[2026-05-09T15:31:03.004+0000] {subprocess.py:106} INFO - }
+[2026-05-09T15:31:03.005+0000] {subprocess.py:106} INFO - 
+[2026-05-09T15:31:03.005+0000] {subprocess.py:106} INFO - 
+[2026-05-09T15:31:03.009+0000] {subprocess.py:106} INFO - 26/05/09 15:31:03 INFO CodecPool: Got brand-new compressor [.snappy]
+[2026-05-09T15:31:03.010+0000] {subprocess.py:106} INFO - 26/05/09 15:31:03 INFO CodecPool: Got brand-new compressor [.snappy]
+[2026-05-09T15:31:03.285+0000] {subprocess.py:106} INFO - 26/05/09 15:31:03 INFO FileScanRDD: Reading File path: file:///opt/***/data/bank_transactions_data_2_augmented_clean_2.csv, range: 0-4194304, partition values: [empty row]
+[2026-05-09T15:31:03.306+0000] {subprocess.py:106} INFO - 26/05/09 15:31:03 INFO LineRecordReader: Found UTF-8 BOM and skipped it
+[2026-05-09T15:31:03.751+0000] {subprocess.py:106} INFO - 26/05/09 15:31:03 INFO BlockManagerInfo: Removed broadcast_0_piece0 on 4fa6102bee14:39867 in memory (size: 34.3 KiB, free: 434.3 MiB)
+[2026-05-09T15:31:05.194+0000] {subprocess.py:106} INFO - 26/05/09 15:31:05 INFO FileOutputCommitter: Saved output of task 'attempt_202605091531021197038975303526446_0003_m_000001_4' to hdfs://hadoop-namenode:9000/user/***/bronze/_temporary/0/task_202605091531021197038975303526446_0003_m_000001
+[2026-05-09T15:31:05.195+0000] {subprocess.py:106} INFO - 26/05/09 15:31:05 INFO FileOutputCommitter: Saved output of task 'attempt_202605091531021197038975303526446_0003_m_000000_3' to hdfs://hadoop-namenode:9000/user/***/bronze/_temporary/0/task_202605091531021197038975303526446_0003_m_000000
+[2026-05-09T15:31:05.196+0000] {subprocess.py:106} INFO - 26/05/09 15:31:05 INFO SparkHadoopMapRedUtil: attempt_202605091531021197038975303526446_0003_m_000001_4: Committed. Elapsed time: 24 ms.
+[2026-05-09T15:31:05.197+0000] {subprocess.py:106} INFO - 26/05/09 15:31:05 INFO SparkHadoopMapRedUtil: attempt_202605091531021197038975303526446_0003_m_000000_3: Committed. Elapsed time: 24 ms.
+[2026-05-09T15:31:05.211+0000] {subprocess.py:106} INFO - 26/05/09 15:31:05 INFO Executor: Finished task 0.0 in stage 3.0 (TID 3). 2545 bytes result sent to driver
+[2026-05-09T15:31:05.212+0000] {subprocess.py:106} INFO - 26/05/09 15:31:05 INFO Executor: Finished task 1.0 in stage 3.0 (TID 4). 2545 bytes result sent to driver
+[2026-05-09T15:31:05.216+0000] {subprocess.py:106} INFO - 26/05/09 15:31:05 INFO TaskSetManager: Finished task 0.0 in stage 3.0 (TID 3) in 2605 ms on 4fa6102bee14 (executor driver) (1/2)
+[2026-05-09T15:31:05.217+0000] {subprocess.py:106} INFO - 26/05/09 15:31:05 INFO TaskSetManager: Finished task 1.0 in stage 3.0 (TID 4) in 2605 ms on 4fa6102bee14 (executor driver) (2/2)
+[2026-05-09T15:31:05.221+0000] {subprocess.py:106} INFO - 26/05/09 15:31:05 INFO TaskSchedulerImpl: Removed TaskSet 3.0, whose tasks have all completed, from pool
+[2026-05-09T15:31:05.222+0000] {subprocess.py:106} INFO - 26/05/09 15:31:05 INFO DAGScheduler: ResultStage 3 (parquet at NativeMethodAccessorImpl.java:0) finished in 2.669 s
+[2026-05-09T15:31:05.223+0000] {subprocess.py:106} INFO - 26/05/09 15:31:05 INFO DAGScheduler: Job 2 is finished. Cancelling potential speculative or zombie tasks for this job
+[2026-05-09T15:31:05.224+0000] {subprocess.py:106} INFO - 26/05/09 15:31:05 INFO TaskSchedulerImpl: Killing all running tasks in stage 3: Stage finished
+[2026-05-09T15:31:05.226+0000] {subprocess.py:106} INFO - 26/05/09 15:31:05 INFO DAGScheduler: Job 2 finished: parquet at NativeMethodAccessorImpl.java:0, took 2.679113 s
+[2026-05-09T15:31:05.227+0000] {subprocess.py:106} INFO - 26/05/09 15:31:05 INFO FileFormatWriter: Start to commit write Job 94c07361-1d51-4e22-98ae-2df54f37b692.
+[2026-05-09T15:31:05.294+0000] {subprocess.py:106} INFO - 26/05/09 15:31:05 INFO FileFormatWriter: Write Job 94c07361-1d51-4e22-98ae-2df54f37b692 committed. Elapsed time: 65 ms.
+[2026-05-09T15:31:05.298+0000] {subprocess.py:106} INFO - 26/05/09 15:31:05 INFO FileFormatWriter: Finished processing stats for write job 94c07361-1d51-4e22-98ae-2df54f37b692.
+[2026-05-09T15:31:05.302+0000] {subprocess.py:106} INFO - ✅ Successfully loaded 50000 records to HDFS Bronze
+[2026-05-09T15:31:05.303+0000] {subprocess.py:106} INFO - 
+[2026-05-09T15:31:05.303+0000] {subprocess.py:106} INFO - ============================================================
+[2026-05-09T15:31:05.304+0000] {subprocess.py:106} INFO - ✅ EXTRACT PHASE COMPLETED
+[2026-05-09T15:31:05.305+0000] {subprocess.py:106} INFO - ============================================================
+[2026-05-09T15:31:05.305+0000] {subprocess.py:106} INFO - 26/05/09 15:31:05 INFO SparkContext: SparkContext is stopping with exitCode 0.
+[2026-05-09T15:31:05.318+0000] {subprocess.py:106} INFO - 26/05/09 15:31:05 INFO SparkUI: Stopped Spark web UI at http://4fa6102bee14:4040
+[2026-05-09T15:31:05.332+0000] {subprocess.py:106} INFO - 26/05/09 15:31:05 INFO MapOutputTrackerMasterEndpoint: MapOutputTrackerMasterEndpoint stopped!
+[2026-05-09T15:31:05.354+0000] {subprocess.py:106} INFO - 26/05/09 15:31:05 INFO MemoryStore: MemoryStore cleared
+[2026-05-09T15:31:05.355+0000] {subprocess.py:106} INFO - 26/05/09 15:31:05 INFO BlockManager: BlockManager stopped
+[2026-05-09T15:31:05.360+0000] {subprocess.py:106} INFO - 26/05/09 15:31:05 INFO BlockManagerMaster: BlockManagerMaster stopped
+[2026-05-09T15:31:05.363+0000] {subprocess.py:106} INFO - 26/05/09 15:31:05 INFO OutputCommitCoordinator$OutputCommitCoordinatorEndpoint: OutputCommitCoordinator stopped!
+[2026-05-09T15:31:05.379+0000] {subprocess.py:106} INFO - 26/05/09 15:31:05 INFO SparkContext: Successfully stopped SparkContext
+[2026-05-09T15:31:05.589+0000] {subprocess.py:106} INFO - 26/05/09 15:31:05 INFO ShutdownHookManager: Shutdown hook called
+[2026-05-09T15:31:05.591+0000] {subprocess.py:106} INFO - 26/05/09 15:31:05 INFO ShutdownHookManager: Deleting directory /tmp/spark-8b017919-b741-48fc-807f-4e0d502df56d
+[2026-05-09T15:31:05.597+0000] {subprocess.py:106} INFO - 26/05/09 15:31:05 INFO ShutdownHookManager: Deleting directory /tmp/spark-4a5a73f9-a67a-4590-a9c7-9e1d59b1a61a
+[2026-05-09T15:31:05.602+0000] {subprocess.py:106} INFO - 26/05/09 15:31:05 INFO ShutdownHookManager: Deleting directory /tmp/spark-4a5a73f9-a67a-4590-a9c7-9e1d59b1a61a/pyspark-55ea545c-f12e-46ea-887e-e37838c7bfc5
+[2026-05-09T15:31:05.723+0000] {subprocess.py:110} INFO - Command exited with return code 0
+[2026-05-09T15:31:05.765+0000] {taskinstance.py:340} INFO - ::group::Post task execution logs
+[2026-05-09T15:31:05.766+0000] {taskinstance.py:352} INFO - Marking task as SUCCESS. dag_id=etl_pipeline_3_stage, task_id=extract_local_to_hdfs, run_id=manual__2026-05-09T15:30:46.962942+00:00, execution_date=20260509T153046, start_date=20260509T153050, end_date=20260509T153105
+[2026-05-09T15:31:05.800+0000] {local_task_job_runner.py:266} INFO - Task exited with return code 0
+[2026-05-09T15:31:05.835+0000] {taskinstance.py:3895} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2026-05-09T15:31:05.838+0000] {local_task_job_runner.py:245} INFO - ::endgroup::

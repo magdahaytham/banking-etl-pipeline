@@ -1,0 +1,348 @@
+[2026-05-09T15:26:06.729+0000] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2026-05-09T15:26:06.752+0000] {taskinstance.py:2613} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: etl_pipeline_3_stage.extract_local_to_hdfs manual__2026-05-09T15:26:01.453097+00:00 [queued]>
+[2026-05-09T15:26:06.762+0000] {taskinstance.py:2613} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: etl_pipeline_3_stage.extract_local_to_hdfs manual__2026-05-09T15:26:01.453097+00:00 [queued]>
+[2026-05-09T15:26:06.763+0000] {taskinstance.py:2866} INFO - Starting attempt 1 of 2
+[2026-05-09T15:26:06.781+0000] {taskinstance.py:2889} INFO - Executing <Task(BashOperator): extract_local_to_hdfs> on 2026-05-09 15:26:01.453097+00:00
+[2026-05-09T15:26:06.789+0000] {standard_task_runner.py:72} INFO - Started process 423 to run task
+[2026-05-09T15:26:06.793+0000] {standard_task_runner.py:104} INFO - Running: ['***', 'tasks', 'run', 'etl_pipeline_3_stage', 'extract_local_to_hdfs', 'manual__2026-05-09T15:26:01.453097+00:00', '--job-id', '428', '--raw', '--subdir', 'DAGS_FOLDER/etl_pipeline_dag.py', '--cfg-path', '/tmp/tmpjt3igtoe']
+[2026-05-09T15:26:06.797+0000] {standard_task_runner.py:105} INFO - Job 428: Subtask extract_local_to_hdfs
+[2026-05-09T15:26:06.878+0000] {task_command.py:467} INFO - Running <TaskInstance: etl_pipeline_3_stage.extract_local_to_hdfs manual__2026-05-09T15:26:01.453097+00:00 [running]> on host 68a420b73c54
+[2026-05-09T15:26:06.989+0000] {taskinstance.py:3132} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='bigdata_team' AIRFLOW_CTX_DAG_ID='etl_pipeline_3_stage' AIRFLOW_CTX_TASK_ID='extract_local_to_hdfs' AIRFLOW_CTX_EXECUTION_DATE='2026-05-09T15:26:01.453097+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-05-09T15:26:01.453097+00:00'
+[2026-05-09T15:26:06.991+0000] {taskinstance.py:731} INFO - ::endgroup::
+[2026-05-09T15:26:07.019+0000] {subprocess.py:78} INFO - Tmp dir root location: /tmp
+[2026-05-09T15:26:07.021+0000] {subprocess.py:88} INFO - Running command: ['/usr/bin/bash', '-c', 'docker exec spark-jupyter bash -c "cd /opt/***/spark_jobs && spark-submit --master local[*] e_extract.py"']
+[2026-05-09T15:26:07.042+0000] {subprocess.py:99} INFO - Output:
+[2026-05-09T15:26:10.762+0000] {subprocess.py:106} INFO - 26/05/09 15:26:10 INFO SparkContext: Running Spark version 3.5.0
+[2026-05-09T15:26:10.765+0000] {subprocess.py:106} INFO - 26/05/09 15:26:10 INFO SparkContext: OS info Linux, 6.6.87.2-microsoft-standard-WSL2, amd64
+[2026-05-09T15:26:10.766+0000] {subprocess.py:106} INFO - 26/05/09 15:26:10 INFO SparkContext: Java version 17.0.8.1
+[2026-05-09T15:26:10.843+0000] {subprocess.py:106} INFO - 26/05/09 15:26:10 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+[2026-05-09T15:26:10.981+0000] {subprocess.py:106} INFO - 26/05/09 15:26:10 INFO ResourceUtils: ==============================================================
+[2026-05-09T15:26:10.982+0000] {subprocess.py:106} INFO - 26/05/09 15:26:10 INFO ResourceUtils: No custom resources configured for spark.driver.
+[2026-05-09T15:26:10.983+0000] {subprocess.py:106} INFO - 26/05/09 15:26:10 INFO ResourceUtils: ==============================================================
+[2026-05-09T15:26:10.984+0000] {subprocess.py:106} INFO - 26/05/09 15:26:10 INFO SparkContext: Submitted application: Extract_Local_to_HDFS
+[2026-05-09T15:26:11.011+0000] {subprocess.py:106} INFO - 26/05/09 15:26:11 INFO ResourceProfile: Default ResourceProfile created, executor resources: Map(cores -> name: cores, amount: 1, script: , vendor: , memory -> name: memory, amount: 1024, script: , vendor: , offHeap -> name: offHeap, amount: 0, script: , vendor: ), task resources: Map(cpus -> name: cpus, amount: 1.0)
+[2026-05-09T15:26:11.022+0000] {subprocess.py:106} INFO - 26/05/09 15:26:11 INFO ResourceProfile: Limiting resource is cpu
+[2026-05-09T15:26:11.023+0000] {subprocess.py:106} INFO - 26/05/09 15:26:11 INFO ResourceProfileManager: Added ResourceProfile id: 0
+[2026-05-09T15:26:11.086+0000] {subprocess.py:106} INFO - 26/05/09 15:26:11 INFO SecurityManager: Changing view acls to: root
+[2026-05-09T15:26:11.088+0000] {subprocess.py:106} INFO - 26/05/09 15:26:11 INFO SecurityManager: Changing modify acls to: root
+[2026-05-09T15:26:11.088+0000] {subprocess.py:106} INFO - 26/05/09 15:26:11 INFO SecurityManager: Changing view acls groups to:
+[2026-05-09T15:26:11.089+0000] {subprocess.py:106} INFO - 26/05/09 15:26:11 INFO SecurityManager: Changing modify acls groups to:
+[2026-05-09T15:26:11.090+0000] {subprocess.py:106} INFO - 26/05/09 15:26:11 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: root; groups with view permissions: EMPTY; users with modify permissions: root; groups with modify permissions: EMPTY
+[2026-05-09T15:26:11.434+0000] {subprocess.py:106} INFO - 26/05/09 15:26:11 INFO Utils: Successfully started service 'sparkDriver' on port 36129.
+[2026-05-09T15:26:11.472+0000] {subprocess.py:106} INFO - 26/05/09 15:26:11 INFO SparkEnv: Registering MapOutputTracker
+[2026-05-09T15:26:11.520+0000] {subprocess.py:106} INFO - 26/05/09 15:26:11 INFO SparkEnv: Registering BlockManagerMaster
+[2026-05-09T15:26:11.546+0000] {subprocess.py:106} INFO - 26/05/09 15:26:11 INFO BlockManagerMasterEndpoint: Using org.apache.spark.storage.DefaultTopologyMapper for getting topology information
+[2026-05-09T15:26:11.548+0000] {subprocess.py:106} INFO - 26/05/09 15:26:11 INFO BlockManagerMasterEndpoint: BlockManagerMasterEndpoint up
+[2026-05-09T15:26:11.554+0000] {subprocess.py:106} INFO - 26/05/09 15:26:11 INFO SparkEnv: Registering BlockManagerMasterHeartbeat
+[2026-05-09T15:26:11.605+0000] {subprocess.py:106} INFO - 26/05/09 15:26:11 INFO DiskBlockManager: Created local directory at /tmp/blockmgr-e34f5583-55f8-4693-86a6-16c5443c3096
+[2026-05-09T15:26:11.628+0000] {subprocess.py:106} INFO - 26/05/09 15:26:11 INFO MemoryStore: MemoryStore started with capacity 434.4 MiB
+[2026-05-09T15:26:11.654+0000] {subprocess.py:106} INFO - 26/05/09 15:26:11 INFO SparkEnv: Registering OutputCommitCoordinator
+[2026-05-09T15:26:11.839+0000] {subprocess.py:106} INFO - 26/05/09 15:26:11 INFO JettyUtils: Start Jetty 0.0.0.0:4040 for SparkUI
+[2026-05-09T15:26:11.925+0000] {subprocess.py:106} INFO - 26/05/09 15:26:11 INFO Utils: Successfully started service 'SparkUI' on port 4040.
+[2026-05-09T15:26:12.071+0000] {subprocess.py:106} INFO - 26/05/09 15:26:12 INFO Executor: Starting executor ID driver on host 4fa6102bee14
+[2026-05-09T15:26:12.072+0000] {subprocess.py:106} INFO - 26/05/09 15:26:12 INFO Executor: OS info Linux, 6.6.87.2-microsoft-standard-WSL2, amd64
+[2026-05-09T15:26:12.073+0000] {subprocess.py:106} INFO - 26/05/09 15:26:12 INFO Executor: Java version 17.0.8.1
+[2026-05-09T15:26:12.081+0000] {subprocess.py:106} INFO - 26/05/09 15:26:12 INFO Executor: Starting executor with user classpath (userClassPathFirst = false): ''
+[2026-05-09T15:26:12.083+0000] {subprocess.py:106} INFO - 26/05/09 15:26:12 INFO Executor: Created or updated repl class loader org.apache.spark.util.MutableURLClassLoader@62a083f9 for default.
+[2026-05-09T15:26:12.114+0000] {subprocess.py:106} INFO - 26/05/09 15:26:12 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 40585.
+[2026-05-09T15:26:12.115+0000] {subprocess.py:106} INFO - 26/05/09 15:26:12 INFO NettyBlockTransferService: Server created on 4fa6102bee14:40585
+[2026-05-09T15:26:12.117+0000] {subprocess.py:106} INFO - 26/05/09 15:26:12 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+[2026-05-09T15:26:12.126+0000] {subprocess.py:106} INFO - 26/05/09 15:26:12 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(driver, 4fa6102bee14, 40585, None)
+[2026-05-09T15:26:12.132+0000] {subprocess.py:106} INFO - 26/05/09 15:26:12 INFO BlockManagerMasterEndpoint: Registering block manager 4fa6102bee14:40585 with 434.4 MiB RAM, BlockManagerId(driver, 4fa6102bee14, 40585, None)
+[2026-05-09T15:26:12.135+0000] {subprocess.py:106} INFO - 26/05/09 15:26:12 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(driver, 4fa6102bee14, 40585, None)
+[2026-05-09T15:26:12.143+0000] {subprocess.py:106} INFO - 26/05/09 15:26:12 INFO BlockManager: Initialized BlockManager: BlockManagerId(driver, 4fa6102bee14, 40585, None)
+[2026-05-09T15:26:12.656+0000] {subprocess.py:106} INFO - ============================================================
+[2026-05-09T15:26:12.657+0000] {subprocess.py:106} INFO - 📦 EXTRACT PHASE: Local → HDFS Bronze
+[2026-05-09T15:26:12.658+0000] {subprocess.py:106} INFO - ============================================================
+[2026-05-09T15:26:12.659+0000] {subprocess.py:106} INFO - 
+[2026-05-09T15:26:12.659+0000] {subprocess.py:106} INFO - 📖 Reading from Local storage...
+[2026-05-09T15:26:12.742+0000] {subprocess.py:106} INFO - 26/05/09 15:26:12 INFO SharedState: Setting hive.metastore.warehouse.dir ('null') to the value of spark.sql.warehouse.dir.
+[2026-05-09T15:26:12.752+0000] {subprocess.py:106} INFO - 26/05/09 15:26:12 INFO SharedState: Warehouse path is 'file:/opt/***/spark_jobs/spark-warehouse'.
+[2026-05-09T15:26:13.821+0000] {subprocess.py:106} INFO - 26/05/09 15:26:13 INFO InMemoryFileIndex: It took 55 ms to list leaf files for 1 paths.
+[2026-05-09T15:26:15.216+0000] {subprocess.py:106} INFO - 26/05/09 15:26:15 INFO FileSourceStrategy: Pushed Filters:
+[2026-05-09T15:26:15.230+0000] {subprocess.py:106} INFO - 26/05/09 15:26:15 INFO FileSourceStrategy: Post-Scan Filters:
+[2026-05-09T15:26:15.935+0000] {subprocess.py:106} INFO - 26/05/09 15:26:15 INFO CodeGenerator: Code generated in 266.044784 ms
+[2026-05-09T15:26:16.007+0000] {subprocess.py:106} INFO - 26/05/09 15:26:16 INFO MemoryStore: Block broadcast_0 stored as values in memory (estimated size 199.6 KiB, free 434.2 MiB)
+[2026-05-09T15:26:16.095+0000] {subprocess.py:106} INFO - 26/05/09 15:26:16 INFO MemoryStore: Block broadcast_0_piece0 stored as bytes in memory (estimated size 34.3 KiB, free 434.2 MiB)
+[2026-05-09T15:26:16.099+0000] {subprocess.py:106} INFO - 26/05/09 15:26:16 INFO BlockManagerInfo: Added broadcast_0_piece0 in memory on 4fa6102bee14:40585 (size: 34.3 KiB, free: 434.4 MiB)
+[2026-05-09T15:26:16.104+0000] {subprocess.py:106} INFO - 26/05/09 15:26:16 INFO SparkContext: Created broadcast 0 from count at NativeMethodAccessorImpl.java:0
+[2026-05-09T15:26:16.133+0000] {subprocess.py:106} INFO - 26/05/09 15:26:16 INFO FileSourceScanExec: Planning scan with bin packing, max size: 4194304 bytes, open cost is considered as scanning 4194304 bytes.
+[2026-05-09T15:26:16.318+0000] {subprocess.py:106} INFO - 26/05/09 15:26:16 INFO DAGScheduler: Registering RDD 3 (count at NativeMethodAccessorImpl.java:0) as input to shuffle 0
+[2026-05-09T15:26:16.330+0000] {subprocess.py:106} INFO - 26/05/09 15:26:16 INFO DAGScheduler: Got map stage job 0 (count at NativeMethodAccessorImpl.java:0) with 2 output partitions
+[2026-05-09T15:26:16.331+0000] {subprocess.py:106} INFO - 26/05/09 15:26:16 INFO DAGScheduler: Final stage: ShuffleMapStage 0 (count at NativeMethodAccessorImpl.java:0)
+[2026-05-09T15:26:16.332+0000] {subprocess.py:106} INFO - 26/05/09 15:26:16 INFO DAGScheduler: Parents of final stage: List()
+[2026-05-09T15:26:16.334+0000] {subprocess.py:106} INFO - 26/05/09 15:26:16 INFO DAGScheduler: Missing parents: List()
+[2026-05-09T15:26:16.344+0000] {subprocess.py:106} INFO - 26/05/09 15:26:16 INFO DAGScheduler: Submitting ShuffleMapStage 0 (MapPartitionsRDD[3] at count at NativeMethodAccessorImpl.java:0), which has no missing parents
+[2026-05-09T15:26:16.532+0000] {subprocess.py:106} INFO - 26/05/09 15:26:16 INFO MemoryStore: Block broadcast_1 stored as values in memory (estimated size 18.4 KiB, free 434.2 MiB)
+[2026-05-09T15:26:16.545+0000] {subprocess.py:106} INFO - 26/05/09 15:26:16 INFO MemoryStore: Block broadcast_1_piece0 stored as bytes in memory (estimated size 9.0 KiB, free 434.1 MiB)
+[2026-05-09T15:26:16.547+0000] {subprocess.py:106} INFO - 26/05/09 15:26:16 INFO BlockManagerInfo: Added broadcast_1_piece0 in memory on 4fa6102bee14:40585 (size: 9.0 KiB, free: 434.4 MiB)
+[2026-05-09T15:26:16.548+0000] {subprocess.py:106} INFO - 26/05/09 15:26:16 INFO SparkContext: Created broadcast 1 from broadcast at DAGScheduler.scala:1580
+[2026-05-09T15:26:16.572+0000] {subprocess.py:106} INFO - 26/05/09 15:26:16 INFO DAGScheduler: Submitting 2 missing tasks from ShuffleMapStage 0 (MapPartitionsRDD[3] at count at NativeMethodAccessorImpl.java:0) (first 15 tasks are for partitions Vector(0, 1))
+[2026-05-09T15:26:16.578+0000] {subprocess.py:106} INFO - 26/05/09 15:26:16 INFO TaskSchedulerImpl: Adding task set 0.0 with 2 tasks resource profile 0
+[2026-05-09T15:26:16.649+0000] {subprocess.py:106} INFO - 26/05/09 15:26:16 INFO TaskSetManager: Starting task 0.0 in stage 0.0 (TID 0) (4fa6102bee14, executor driver, partition 0, PROCESS_LOCAL, 8238 bytes)
+[2026-05-09T15:26:16.658+0000] {subprocess.py:106} INFO - 26/05/09 15:26:16 INFO TaskSetManager: Starting task 1.0 in stage 0.0 (TID 1) (4fa6102bee14, executor driver, partition 1, PROCESS_LOCAL, 8238 bytes)
+[2026-05-09T15:26:16.676+0000] {subprocess.py:106} INFO - 26/05/09 15:26:16 INFO Executor: Running task 1.0 in stage 0.0 (TID 1)
+[2026-05-09T15:26:16.677+0000] {subprocess.py:106} INFO - 26/05/09 15:26:16 INFO Executor: Running task 0.0 in stage 0.0 (TID 0)
+[2026-05-09T15:26:16.827+0000] {subprocess.py:106} INFO - 26/05/09 15:26:16 INFO CodeGenerator: Code generated in 15.232966 ms
+[2026-05-09T15:26:16.843+0000] {subprocess.py:106} INFO - 26/05/09 15:26:16 INFO FileScanRDD: Reading File path: file:///opt/***/data/bank_transactions_data_2_augmented_clean_2.csv, range: 4194304-5441166, partition values: [empty row]
+[2026-05-09T15:26:16.844+0000] {subprocess.py:106} INFO - 26/05/09 15:26:16 INFO FileScanRDD: Reading File path: file:///opt/***/data/bank_transactions_data_2_augmented_clean_2.csv, range: 0-4194304, partition values: [empty row]
+[2026-05-09T15:26:16.862+0000] {subprocess.py:106} INFO - 26/05/09 15:26:16 INFO CodeGenerator: Code generated in 13.403 ms
+[2026-05-09T15:26:16.947+0000] {subprocess.py:106} INFO - 26/05/09 15:26:16 INFO LineRecordReader: Found UTF-8 BOM and skipped it
+[2026-05-09T15:26:17.104+0000] {subprocess.py:106} INFO - 26/05/09 15:26:17 INFO Executor: Finished task 1.0 in stage 0.0 (TID 1). 2014 bytes result sent to driver
+[2026-05-09T15:26:17.117+0000] {subprocess.py:106} INFO - 26/05/09 15:26:17 INFO TaskSetManager: Finished task 1.0 in stage 0.0 (TID 1) in 460 ms on 4fa6102bee14 (executor driver) (1/2)
+[2026-05-09T15:26:17.141+0000] {subprocess.py:106} INFO - 26/05/09 15:26:17 INFO Executor: Finished task 0.0 in stage 0.0 (TID 0). 2014 bytes result sent to driver
+[2026-05-09T15:26:17.145+0000] {subprocess.py:106} INFO - 26/05/09 15:26:17 INFO TaskSetManager: Finished task 0.0 in stage 0.0 (TID 0) in 516 ms on 4fa6102bee14 (executor driver) (2/2)
+[2026-05-09T15:26:17.146+0000] {subprocess.py:106} INFO - 26/05/09 15:26:17 INFO TaskSchedulerImpl: Removed TaskSet 0.0, whose tasks have all completed, from pool
+[2026-05-09T15:26:17.147+0000] {subprocess.py:106} INFO - 26/05/09 15:26:17 INFO DAGScheduler: ShuffleMapStage 0 (count at NativeMethodAccessorImpl.java:0) finished in 0.761 s
+[2026-05-09T15:26:17.149+0000] {subprocess.py:106} INFO - 26/05/09 15:26:17 INFO DAGScheduler: looking for newly runnable stages
+[2026-05-09T15:26:17.150+0000] {subprocess.py:106} INFO - 26/05/09 15:26:17 INFO DAGScheduler: running: Set()
+[2026-05-09T15:26:17.151+0000] {subprocess.py:106} INFO - 26/05/09 15:26:17 INFO DAGScheduler: waiting: Set()
+[2026-05-09T15:26:17.155+0000] {subprocess.py:106} INFO - 26/05/09 15:26:17 INFO DAGScheduler: failed: Set()
+[2026-05-09T15:26:17.226+0000] {subprocess.py:106} INFO - 26/05/09 15:26:17 INFO CodeGenerator: Code generated in 19.93875 ms
+[2026-05-09T15:26:17.274+0000] {subprocess.py:106} INFO - 26/05/09 15:26:17 INFO SparkContext: Starting job: count at NativeMethodAccessorImpl.java:0
+[2026-05-09T15:26:17.281+0000] {subprocess.py:106} INFO - 26/05/09 15:26:17 INFO DAGScheduler: Got job 1 (count at NativeMethodAccessorImpl.java:0) with 1 output partitions
+[2026-05-09T15:26:17.282+0000] {subprocess.py:106} INFO - 26/05/09 15:26:17 INFO DAGScheduler: Final stage: ResultStage 2 (count at NativeMethodAccessorImpl.java:0)
+[2026-05-09T15:26:17.287+0000] {subprocess.py:106} INFO - 26/05/09 15:26:17 INFO DAGScheduler: Parents of final stage: List(ShuffleMapStage 1)
+[2026-05-09T15:26:17.288+0000] {subprocess.py:106} INFO - 26/05/09 15:26:17 INFO DAGScheduler: Missing parents: List()
+[2026-05-09T15:26:17.289+0000] {subprocess.py:106} INFO - 26/05/09 15:26:17 INFO DAGScheduler: Submitting ResultStage 2 (MapPartitionsRDD[6] at count at NativeMethodAccessorImpl.java:0), which has no missing parents
+[2026-05-09T15:26:17.303+0000] {subprocess.py:106} INFO - 26/05/09 15:26:17 INFO MemoryStore: Block broadcast_2 stored as values in memory (estimated size 12.5 KiB, free 434.1 MiB)
+[2026-05-09T15:26:17.311+0000] {subprocess.py:106} INFO - 26/05/09 15:26:17 INFO MemoryStore: Block broadcast_2_piece0 stored as bytes in memory (estimated size 5.9 KiB, free 434.1 MiB)
+[2026-05-09T15:26:17.312+0000] {subprocess.py:106} INFO - 26/05/09 15:26:17 INFO BlockManagerInfo: Added broadcast_2_piece0 in memory on 4fa6102bee14:40585 (size: 5.9 KiB, free: 434.4 MiB)
+[2026-05-09T15:26:17.313+0000] {subprocess.py:106} INFO - 26/05/09 15:26:17 INFO SparkContext: Created broadcast 2 from broadcast at DAGScheduler.scala:1580
+[2026-05-09T15:26:17.317+0000] {subprocess.py:106} INFO - 26/05/09 15:26:17 INFO DAGScheduler: Submitting 1 missing tasks from ResultStage 2 (MapPartitionsRDD[6] at count at NativeMethodAccessorImpl.java:0) (first 15 tasks are for partitions Vector(0))
+[2026-05-09T15:26:17.318+0000] {subprocess.py:106} INFO - 26/05/09 15:26:17 INFO TaskSchedulerImpl: Adding task set 2.0 with 1 tasks resource profile 0
+[2026-05-09T15:26:17.327+0000] {subprocess.py:106} INFO - 26/05/09 15:26:17 INFO TaskSetManager: Starting task 0.0 in stage 2.0 (TID 2) (4fa6102bee14, executor driver, partition 0, NODE_LOCAL, 7615 bytes)
+[2026-05-09T15:26:17.328+0000] {subprocess.py:106} INFO - 26/05/09 15:26:17 INFO Executor: Running task 0.0 in stage 2.0 (TID 2)
+[2026-05-09T15:26:17.383+0000] {subprocess.py:106} INFO - 26/05/09 15:26:17 INFO ShuffleBlockFetcherIterator: Getting 2 (120.0 B) non-empty blocks including 2 (120.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+[2026-05-09T15:26:17.386+0000] {subprocess.py:106} INFO - 26/05/09 15:26:17 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 15 ms
+[2026-05-09T15:26:17.413+0000] {subprocess.py:106} INFO - 26/05/09 15:26:17 INFO CodeGenerator: Code generated in 18.202167 ms
+[2026-05-09T15:26:17.448+0000] {subprocess.py:106} INFO - 26/05/09 15:26:17 INFO Executor: Finished task 0.0 in stage 2.0 (TID 2). 4081 bytes result sent to driver
+[2026-05-09T15:26:17.453+0000] {subprocess.py:106} INFO - 26/05/09 15:26:17 INFO TaskSetManager: Finished task 0.0 in stage 2.0 (TID 2) in 129 ms on 4fa6102bee14 (executor driver) (1/1)
+[2026-05-09T15:26:17.454+0000] {subprocess.py:106} INFO - 26/05/09 15:26:17 INFO TaskSchedulerImpl: Removed TaskSet 2.0, whose tasks have all completed, from pool
+[2026-05-09T15:26:17.457+0000] {subprocess.py:106} INFO - 26/05/09 15:26:17 INFO DAGScheduler: ResultStage 2 (count at NativeMethodAccessorImpl.java:0) finished in 0.158 s
+[2026-05-09T15:26:17.459+0000] {subprocess.py:106} INFO - 26/05/09 15:26:17 INFO DAGScheduler: Job 1 is finished. Cancelling potential speculative or zombie tasks for this job
+[2026-05-09T15:26:17.460+0000] {subprocess.py:106} INFO - 26/05/09 15:26:17 INFO TaskSchedulerImpl: Killing all running tasks in stage 2: Stage finished
+[2026-05-09T15:26:17.463+0000] {subprocess.py:106} INFO - 26/05/09 15:26:17 INFO DAGScheduler: Job 1 finished: count at NativeMethodAccessorImpl.java:0, took 0.188098 s
+[2026-05-09T15:26:17.474+0000] {subprocess.py:106} INFO - ✅ Read 50000 records from Local
+[2026-05-09T15:26:17.475+0000] {subprocess.py:106} INFO - 
+[2026-05-09T15:26:17.476+0000] {subprocess.py:106} INFO - 💾 Writing to HDFS Bronze layer: hdfs://hadoop-namenode:9000/user/***/bronze/
+[2026-05-09T15:26:15.711+0000] {subprocess.py:106} INFO - 26/05/09 15:26:15 INFO FileSourceStrategy: Pushed Filters:
+[2026-05-09T15:26:15.712+0000] {subprocess.py:106} INFO - 26/05/09 15:26:15 INFO FileSourceStrategy: Post-Scan Filters:
+[2026-05-09T15:26:15.763+0000] {subprocess.py:106} INFO - 26/05/09 15:26:15 INFO ParquetUtils: Using default output committer for Parquet: org.apache.parquet.hadoop.ParquetOutputCommitter
+[2026-05-09T15:26:15.791+0000] {subprocess.py:106} INFO - 26/05/09 15:26:15 INFO FileOutputCommitter: File Output Committer Algorithm version is 1
+[2026-05-09T15:26:15.792+0000] {subprocess.py:106} INFO - 26/05/09 15:26:15 INFO FileOutputCommitter: FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+[2026-05-09T15:26:15.793+0000] {subprocess.py:106} INFO - 26/05/09 15:26:15 INFO SQLHadoopMapReduceCommitProtocol: Using user defined output committer class org.apache.parquet.hadoop.ParquetOutputCommitter
+[2026-05-09T15:26:15.794+0000] {subprocess.py:106} INFO - 26/05/09 15:26:15 INFO FileOutputCommitter: File Output Committer Algorithm version is 1
+[2026-05-09T15:26:15.795+0000] {subprocess.py:106} INFO - 26/05/09 15:26:15 INFO FileOutputCommitter: FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+[2026-05-09T15:26:15.796+0000] {subprocess.py:106} INFO - 26/05/09 15:26:15 INFO SQLHadoopMapReduceCommitProtocol: Using output committer class org.apache.parquet.hadoop.ParquetOutputCommitter
+[2026-05-09T15:26:16.077+0000] {subprocess.py:106} INFO - Traceback (most recent call last):
+[2026-05-09T15:26:16.079+0000] {subprocess.py:106} INFO -   File "/opt/***/spark_jobs/e_extract.py", line 46, in <module>
+[2026-05-09T15:26:16.087+0000] {subprocess.py:106} INFO -     df.write.mode("append").parquet(hdfs_bronze_path)
+[2026-05-09T15:26:16.089+0000] {subprocess.py:106} INFO -   File "/usr/local/spark/python/lib/pyspark.zip/pyspark/sql/readwriter.py", line 1721, in parquet
+[2026-05-09T15:26:16.092+0000] {subprocess.py:106} INFO -   File "/usr/local/spark/python/lib/py4j-0.10.9.7-src.zip/py4j/java_gateway.py", line 1322, in __call__
+[2026-05-09T15:26:16.094+0000] {subprocess.py:106} INFO -   File "/usr/local/spark/python/lib/pyspark.zip/pyspark/errors/exceptions/captured.py", line 179, in deco
+[2026-05-09T15:26:16.095+0000] {subprocess.py:106} INFO -   File "/usr/local/spark/python/lib/py4j-0.10.9.7-src.zip/py4j/protocol.py", line 326, in get_return_value
+[2026-05-09T15:26:16.140+0000] {subprocess.py:106} INFO - py4j.protocol.Py4JJavaError: An error occurred while calling o39.parquet.
+[2026-05-09T15:26:16.142+0000] {subprocess.py:106} INFO - : org.apache.hadoop.hdfs.server.namenode.SafeModeException: Cannot create directory /user/***/bronze/_temporary/0. Name node is in safe mode.
+[2026-05-09T15:26:16.143+0000] {subprocess.py:106} INFO - The reported blocks 547 needs additional 5 blocks to reach the threshold 0.9990 of total blocks 553.
+[2026-05-09T15:26:16.145+0000] {subprocess.py:106} INFO - The minimum number of live datanodes is not required. Safe mode will be turned off automatically once the thresholds have been reached. NamenodeHostName:hadoop-namenode
+[2026-05-09T15:26:16.146+0000] {subprocess.py:106} INFO - 	at org.apache.hadoop.hdfs.server.namenode.FSNamesystem.newSafemodeException(FSNamesystem.java:1476)
+[2026-05-09T15:26:16.147+0000] {subprocess.py:106} INFO - 	at org.apache.hadoop.hdfs.server.namenode.FSNamesystem.checkNameNodeSafeMode(FSNamesystem.java:1463)
+[2026-05-09T15:26:16.148+0000] {subprocess.py:106} INFO - 	at org.apache.hadoop.hdfs.server.namenode.FSNamesystem.mkdirs(FSNamesystem.java:3232)
+[2026-05-09T15:26:16.149+0000] {subprocess.py:106} INFO - 	at org.apache.hadoop.hdfs.server.namenode.NameNodeRpcServer.mkdirs(NameNodeRpcServer.java:1145)
+[2026-05-09T15:26:16.150+0000] {subprocess.py:106} INFO - 	at org.apache.hadoop.hdfs.protocolPB.ClientNamenodeProtocolServerSideTranslatorPB.mkdirs(ClientNamenodeProtocolServerSideTranslatorPB.java:720)
+[2026-05-09T15:26:16.152+0000] {subprocess.py:106} INFO - 	at org.apache.hadoop.hdfs.protocol.proto.ClientNamenodeProtocolProtos$ClientNamenodeProtocol$2.callBlockingMethod(ClientNamenodeProtocolProtos.java)
+[2026-05-09T15:26:16.153+0000] {subprocess.py:106} INFO - 	at org.apache.hadoop.ipc.ProtobufRpcEngine$Server$ProtoBufRpcInvoker.call(ProtobufRpcEngine.java:528)
+[2026-05-09T15:26:16.154+0000] {subprocess.py:106} INFO - 	at org.apache.hadoop.ipc.RPC$Server.call(RPC.java:1070)
+[2026-05-09T15:26:16.155+0000] {subprocess.py:106} INFO - 	at org.apache.hadoop.ipc.Server$RpcCall.run(Server.java:999)
+[2026-05-09T15:26:16.156+0000] {subprocess.py:106} INFO - 	at org.apache.hadoop.ipc.Server$RpcCall.run(Server.java:927)
+[2026-05-09T15:26:16.157+0000] {subprocess.py:106} INFO - 	at java.security.AccessController.doPrivileged(Native Method)
+[2026-05-09T15:26:16.159+0000] {subprocess.py:106} INFO - 	at javax.security.auth.Subject.doAs(Subject.java:422)
+[2026-05-09T15:26:16.160+0000] {subprocess.py:106} INFO - 	at org.apache.hadoop.security.UserGroupInformation.doAs(UserGroupInformation.java:1730)
+[2026-05-09T15:26:16.161+0000] {subprocess.py:106} INFO - 	at org.apache.hadoop.ipc.Server$Handler.run(Server.java:2915)
+[2026-05-09T15:26:16.162+0000] {subprocess.py:106} INFO - 
+[2026-05-09T15:26:16.163+0000] {subprocess.py:106} INFO - 	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
+[2026-05-09T15:26:16.164+0000] {subprocess.py:106} INFO - 	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77)
+[2026-05-09T15:26:16.165+0000] {subprocess.py:106} INFO - 	at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+[2026-05-09T15:26:16.166+0000] {subprocess.py:106} INFO - 	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
+[2026-05-09T15:26:16.167+0000] {subprocess.py:106} INFO - 	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:480)
+[2026-05-09T15:26:16.168+0000] {subprocess.py:106} INFO - 	at org.apache.hadoop.ipc.RemoteException.instantiateException(RemoteException.java:121)
+[2026-05-09T15:26:16.168+0000] {subprocess.py:106} INFO - 	at org.apache.hadoop.ipc.RemoteException.unwrapRemoteException(RemoteException.java:88)
+[2026-05-09T15:26:16.169+0000] {subprocess.py:106} INFO - 	at org.apache.hadoop.hdfs.DFSClient.primitiveMkdir(DFSClient.java:2509)
+[2026-05-09T15:26:16.170+0000] {subprocess.py:106} INFO - 	at org.apache.hadoop.hdfs.DFSClient.mkdirs(DFSClient.java:2483)
+[2026-05-09T15:26:16.171+0000] {subprocess.py:106} INFO - 	at org.apache.hadoop.hdfs.DistributedFileSystem$27.doCall(DistributedFileSystem.java:1485)
+[2026-05-09T15:26:16.172+0000] {subprocess.py:106} INFO - 	at org.apache.hadoop.hdfs.DistributedFileSystem$27.doCall(DistributedFileSystem.java:1482)
+[2026-05-09T15:26:16.173+0000] {subprocess.py:106} INFO - 	at org.apache.hadoop.fs.FileSystemLinkResolver.resolve(FileSystemLinkResolver.java:81)
+[2026-05-09T15:26:16.173+0000] {subprocess.py:106} INFO - 	at org.apache.hadoop.hdfs.DistributedFileSystem.mkdirsInternal(DistributedFileSystem.java:1499)
+[2026-05-09T15:26:16.174+0000] {subprocess.py:106} INFO - 	at org.apache.hadoop.hdfs.DistributedFileSystem.mkdirs(DistributedFileSystem.java:1474)
+[2026-05-09T15:26:16.175+0000] {subprocess.py:106} INFO - 	at org.apache.hadoop.fs.FileSystem.mkdirs(FileSystem.java:2388)
+[2026-05-09T15:26:16.176+0000] {subprocess.py:106} INFO - 	at org.apache.hadoop.mapreduce.lib.output.FileOutputCommitter.setupJob(FileOutputCommitter.java:356)
+[2026-05-09T15:26:16.176+0000] {subprocess.py:106} INFO - 	at org.apache.spark.internal.io.HadoopMapReduceCommitProtocol.setupJob(HadoopMapReduceCommitProtocol.scala:188)
+[2026-05-09T15:26:16.178+0000] {subprocess.py:106} INFO - 	at org.apache.spark.sql.execution.datasources.FileFormatWriter$.writeAndCommit(FileFormatWriter.scala:269)
+[2026-05-09T15:26:16.179+0000] {subprocess.py:106} INFO - 	at org.apache.spark.sql.execution.datasources.FileFormatWriter$.executeWrite(FileFormatWriter.scala:304)
+[2026-05-09T15:26:16.180+0000] {subprocess.py:106} INFO - 	at org.apache.spark.sql.execution.datasources.FileFormatWriter$.write(FileFormatWriter.scala:190)
+[2026-05-09T15:26:16.181+0000] {subprocess.py:106} INFO - 	at org.apache.spark.sql.execution.datasources.InsertIntoHadoopFsRelationCommand.run(InsertIntoHadoopFsRelationCommand.scala:190)
+[2026-05-09T15:26:16.182+0000] {subprocess.py:106} INFO - 	at org.apache.spark.sql.execution.command.DataWritingCommandExec.sideEffectResult$lzycompute(commands.scala:113)
+[2026-05-09T15:26:16.183+0000] {subprocess.py:106} INFO - 	at org.apache.spark.sql.execution.command.DataWritingCommandExec.sideEffectResult(commands.scala:111)
+[2026-05-09T15:26:16.184+0000] {subprocess.py:106} INFO - 	at org.apache.spark.sql.execution.command.DataWritingCommandExec.executeCollect(commands.scala:125)
+[2026-05-09T15:26:16.185+0000] {subprocess.py:106} INFO - 	at org.apache.spark.sql.execution.QueryExecution$$anonfun$eagerlyExecuteCommands$1.$anonfun$applyOrElse$1(QueryExecution.scala:107)
+[2026-05-09T15:26:16.185+0000] {subprocess.py:106} INFO - 	at org.apache.spark.sql.execution.SQLExecution$.$anonfun$withNewExecutionId$6(SQLExecution.scala:125)
+[2026-05-09T15:26:16.186+0000] {subprocess.py:106} INFO - 	at org.apache.spark.sql.execution.SQLExecution$.withSQLConfPropagated(SQLExecution.scala:201)
+[2026-05-09T15:26:16.187+0000] {subprocess.py:106} INFO - 	at org.apache.spark.sql.execution.SQLExecution$.$anonfun$withNewExecutionId$1(SQLExecution.scala:108)
+[2026-05-09T15:26:16.187+0000] {subprocess.py:106} INFO - 	at org.apache.spark.sql.SparkSession.withActive(SparkSession.scala:900)
+[2026-05-09T15:26:16.188+0000] {subprocess.py:106} INFO - 	at org.apache.spark.sql.execution.SQLExecution$.withNewExecutionId(SQLExecution.scala:66)
+[2026-05-09T15:26:16.188+0000] {subprocess.py:106} INFO - 	at org.apache.spark.sql.execution.QueryExecution$$anonfun$eagerlyExecuteCommands$1.applyOrElse(QueryExecution.scala:107)
+[2026-05-09T15:26:16.189+0000] {subprocess.py:106} INFO - 	at org.apache.spark.sql.execution.QueryExecution$$anonfun$eagerlyExecuteCommands$1.applyOrElse(QueryExecution.scala:98)
+[2026-05-09T15:26:16.190+0000] {subprocess.py:106} INFO - 	at org.apache.spark.sql.catalyst.trees.TreeNode.$anonfun$transformDownWithPruning$1(TreeNode.scala:461)
+[2026-05-09T15:26:16.190+0000] {subprocess.py:106} INFO - 	at org.apache.spark.sql.catalyst.trees.CurrentOrigin$.withOrigin(origin.scala:76)
+[2026-05-09T15:26:16.191+0000] {subprocess.py:106} INFO - 	at org.apache.spark.sql.catalyst.trees.TreeNode.transformDownWithPruning(TreeNode.scala:461)
+[2026-05-09T15:26:16.191+0000] {subprocess.py:106} INFO - 	at org.apache.spark.sql.catalyst.plans.logical.LogicalPlan.org$apache$spark$sql$catalyst$plans$logical$AnalysisHelper$$super$transformDownWithPruning(LogicalPlan.scala:32)
+[2026-05-09T15:26:16.192+0000] {subprocess.py:106} INFO - 	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.transformDownWithPruning(AnalysisHelper.scala:267)
+[2026-05-09T15:26:16.192+0000] {subprocess.py:106} INFO - 	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.transformDownWithPruning$(AnalysisHelper.scala:263)
+[2026-05-09T15:26:16.193+0000] {subprocess.py:106} INFO - 	at org.apache.spark.sql.catalyst.plans.logical.LogicalPlan.transformDownWithPruning(LogicalPlan.scala:32)
+[2026-05-09T15:26:16.193+0000] {subprocess.py:106} INFO - 	at org.apache.spark.sql.catalyst.plans.logical.LogicalPlan.transformDownWithPruning(LogicalPlan.scala:32)
+[2026-05-09T15:26:16.194+0000] {subprocess.py:106} INFO - 	at org.apache.spark.sql.catalyst.trees.TreeNode.transformDown(TreeNode.scala:437)
+[2026-05-09T15:26:16.195+0000] {subprocess.py:106} INFO - 	at org.apache.spark.sql.execution.QueryExecution.eagerlyExecuteCommands(QueryExecution.scala:98)
+[2026-05-09T15:26:16.195+0000] {subprocess.py:106} INFO - 	at org.apache.spark.sql.execution.QueryExecution.commandExecuted$lzycompute(QueryExecution.scala:85)
+[2026-05-09T15:26:16.196+0000] {subprocess.py:106} INFO - 	at org.apache.spark.sql.execution.QueryExecution.commandExecuted(QueryExecution.scala:83)
+[2026-05-09T15:26:16.196+0000] {subprocess.py:106} INFO - 	at org.apache.spark.sql.execution.QueryExecution.assertCommandExecuted(QueryExecution.scala:142)
+[2026-05-09T15:26:16.197+0000] {subprocess.py:106} INFO - 	at org.apache.spark.sql.DataFrameWriter.runCommand(DataFrameWriter.scala:859)
+[2026-05-09T15:26:16.197+0000] {subprocess.py:106} INFO - 	at org.apache.spark.sql.DataFrameWriter.saveToV1Source(DataFrameWriter.scala:388)
+[2026-05-09T15:26:16.198+0000] {subprocess.py:106} INFO - 	at org.apache.spark.sql.DataFrameWriter.saveInternal(DataFrameWriter.scala:361)
+[2026-05-09T15:26:16.198+0000] {subprocess.py:106} INFO - 	at org.apache.spark.sql.DataFrameWriter.save(DataFrameWriter.scala:240)
+[2026-05-09T15:26:16.199+0000] {subprocess.py:106} INFO - 	at org.apache.spark.sql.DataFrameWriter.parquet(DataFrameWriter.scala:792)
+[2026-05-09T15:26:16.200+0000] {subprocess.py:106} INFO - 	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+[2026-05-09T15:26:16.200+0000] {subprocess.py:106} INFO - 	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+[2026-05-09T15:26:16.201+0000] {subprocess.py:106} INFO - 	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+[2026-05-09T15:26:16.202+0000] {subprocess.py:106} INFO - 	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+[2026-05-09T15:26:16.202+0000] {subprocess.py:106} INFO - 	at py4j.reflection.MethodInvoker.invoke(MethodInvoker.java:244)
+[2026-05-09T15:26:16.203+0000] {subprocess.py:106} INFO - 	at py4j.reflection.ReflectionEngine.invoke(ReflectionEngine.java:374)
+[2026-05-09T15:26:16.203+0000] {subprocess.py:106} INFO - 	at py4j.Gateway.invoke(Gateway.java:282)
+[2026-05-09T15:26:16.203+0000] {subprocess.py:106} INFO - 	at py4j.commands.AbstractCommand.invokeMethod(AbstractCommand.java:132)
+[2026-05-09T15:26:16.204+0000] {subprocess.py:106} INFO - 	at py4j.commands.CallCommand.execute(CallCommand.java:79)
+[2026-05-09T15:26:16.204+0000] {subprocess.py:106} INFO - 	at py4j.ClientServerConnection.waitForCommands(ClientServerConnection.java:182)
+[2026-05-09T15:26:16.205+0000] {subprocess.py:106} INFO - 	at py4j.ClientServerConnection.run(ClientServerConnection.java:106)
+[2026-05-09T15:26:16.205+0000] {subprocess.py:106} INFO - 	at java.base/java.lang.Thread.run(Thread.java:833)
+[2026-05-09T15:26:16.206+0000] {subprocess.py:106} INFO - Caused by: org.apache.hadoop.ipc.RemoteException(org.apache.hadoop.hdfs.server.namenode.SafeModeException): Cannot create directory /user/***/bronze/_temporary/0. Name node is in safe mode.
+[2026-05-09T15:26:16.206+0000] {subprocess.py:106} INFO - The reported blocks 547 needs additional 5 blocks to reach the threshold 0.9990 of total blocks 553.
+[2026-05-09T15:26:16.207+0000] {subprocess.py:106} INFO - The minimum number of live datanodes is not required. Safe mode will be turned off automatically once the thresholds have been reached. NamenodeHostName:hadoop-namenode
+[2026-05-09T15:26:16.208+0000] {subprocess.py:106} INFO - 	at org.apache.hadoop.hdfs.server.namenode.FSNamesystem.newSafemodeException(FSNamesystem.java:1476)
+[2026-05-09T15:26:16.208+0000] {subprocess.py:106} INFO - 	at org.apache.hadoop.hdfs.server.namenode.FSNamesystem.checkNameNodeSafeMode(FSNamesystem.java:1463)
+[2026-05-09T15:26:16.209+0000] {subprocess.py:106} INFO - 	at org.apache.hadoop.hdfs.server.namenode.FSNamesystem.mkdirs(FSNamesystem.java:3232)
+[2026-05-09T15:26:16.209+0000] {subprocess.py:106} INFO - 	at org.apache.hadoop.hdfs.server.namenode.NameNodeRpcServer.mkdirs(NameNodeRpcServer.java:1145)
+[2026-05-09T15:26:16.210+0000] {subprocess.py:106} INFO - 	at org.apache.hadoop.hdfs.protocolPB.ClientNamenodeProtocolServerSideTranslatorPB.mkdirs(ClientNamenodeProtocolServerSideTranslatorPB.java:720)
+[2026-05-09T15:26:16.210+0000] {subprocess.py:106} INFO - 	at org.apache.hadoop.hdfs.protocol.proto.ClientNamenodeProtocolProtos$ClientNamenodeProtocol$2.callBlockingMethod(ClientNamenodeProtocolProtos.java)
+[2026-05-09T15:26:16.211+0000] {subprocess.py:106} INFO - 	at org.apache.hadoop.ipc.ProtobufRpcEngine$Server$ProtoBufRpcInvoker.call(ProtobufRpcEngine.java:528)
+[2026-05-09T15:26:16.212+0000] {subprocess.py:106} INFO - 	at org.apache.hadoop.ipc.RPC$Server.call(RPC.java:1070)
+[2026-05-09T15:26:16.212+0000] {subprocess.py:106} INFO - 	at org.apache.hadoop.ipc.Server$RpcCall.run(Server.java:999)
+[2026-05-09T15:26:16.213+0000] {subprocess.py:106} INFO - 	at org.apache.hadoop.ipc.Server$RpcCall.run(Server.java:927)
+[2026-05-09T15:26:16.213+0000] {subprocess.py:106} INFO - 	at java.security.AccessController.doPrivileged(Native Method)
+[2026-05-09T15:26:16.214+0000] {subprocess.py:106} INFO - 	at javax.security.auth.Subject.doAs(Subject.java:422)
+[2026-05-09T15:26:16.215+0000] {subprocess.py:106} INFO - 	at org.apache.hadoop.security.UserGroupInformation.doAs(UserGroupInformation.java:1730)
+[2026-05-09T15:26:16.216+0000] {subprocess.py:106} INFO - 	at org.apache.hadoop.ipc.Server$Handler.run(Server.java:2915)
+[2026-05-09T15:26:16.216+0000] {subprocess.py:106} INFO - 
+[2026-05-09T15:26:16.217+0000] {subprocess.py:106} INFO - 	at org.apache.hadoop.ipc.Client.getRpcResponse(Client.java:1612)
+[2026-05-09T15:26:16.218+0000] {subprocess.py:106} INFO - 	at org.apache.hadoop.ipc.Client.call(Client.java:1558)
+[2026-05-09T15:26:16.218+0000] {subprocess.py:106} INFO - 	at org.apache.hadoop.ipc.Client.call(Client.java:1455)
+[2026-05-09T15:26:16.219+0000] {subprocess.py:106} INFO - 	at org.apache.hadoop.ipc.ProtobufRpcEngine2$Invoker.invoke(ProtobufRpcEngine2.java:242)
+[2026-05-09T15:26:16.219+0000] {subprocess.py:106} INFO - 	at org.apache.hadoop.ipc.ProtobufRpcEngine2$Invoker.invoke(ProtobufRpcEngine2.java:129)
+[2026-05-09T15:26:16.220+0000] {subprocess.py:106} INFO - 	at jdk.proxy2/jdk.proxy2.$Proxy39.mkdirs(Unknown Source)
+[2026-05-09T15:26:16.220+0000] {subprocess.py:106} INFO - 	at org.apache.hadoop.hdfs.protocolPB.ClientNamenodeProtocolTranslatorPB.mkdirs(ClientNamenodeProtocolTranslatorPB.java:674)
+[2026-05-09T15:26:16.221+0000] {subprocess.py:106} INFO - 	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+[2026-05-09T15:26:16.222+0000] {subprocess.py:106} INFO - 	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+[2026-05-09T15:26:16.222+0000] {subprocess.py:106} INFO - 	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+[2026-05-09T15:26:16.223+0000] {subprocess.py:106} INFO - 	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+[2026-05-09T15:26:16.223+0000] {subprocess.py:106} INFO - 	at org.apache.hadoop.io.retry.RetryInvocationHandler.invokeMethod(RetryInvocationHandler.java:422)
+[2026-05-09T15:26:16.224+0000] {subprocess.py:106} INFO - 	at org.apache.hadoop.io.retry.RetryInvocationHandler$Call.invokeMethod(RetryInvocationHandler.java:165)
+[2026-05-09T15:26:16.225+0000] {subprocess.py:106} INFO - 	at org.apache.hadoop.io.retry.RetryInvocationHandler$Call.invoke(RetryInvocationHandler.java:157)
+[2026-05-09T15:26:16.225+0000] {subprocess.py:106} INFO - 	at org.apache.hadoop.io.retry.RetryInvocationHandler$Call.invokeOnce(RetryInvocationHandler.java:95)
+[2026-05-09T15:26:16.226+0000] {subprocess.py:106} INFO - 	at org.apache.hadoop.io.retry.RetryInvocationHandler.invoke(RetryInvocationHandler.java:359)
+[2026-05-09T15:26:16.226+0000] {subprocess.py:106} INFO - 	at jdk.proxy2/jdk.proxy2.$Proxy40.mkdirs(Unknown Source)
+[2026-05-09T15:26:16.227+0000] {subprocess.py:106} INFO - 	at org.apache.hadoop.hdfs.DFSClient.primitiveMkdir(DFSClient.java:2507)
+[2026-05-09T15:26:16.228+0000] {subprocess.py:106} INFO - 	... 54 more
+[2026-05-09T15:26:16.228+0000] {subprocess.py:106} INFO - 
+[2026-05-09T15:26:16.229+0000] {subprocess.py:106} INFO - 26/05/09 15:26:16 INFO SparkContext: Invoking stop() from shutdown hook
+[2026-05-09T15:26:16.230+0000] {subprocess.py:106} INFO - 26/05/09 15:26:16 INFO SparkContext: SparkContext is stopping with exitCode 0.
+[2026-05-09T15:26:16.231+0000] {subprocess.py:106} INFO - 26/05/09 15:26:16 INFO SparkUI: Stopped Spark web UI at http://4fa6102bee14:4040
+[2026-05-09T15:26:16.257+0000] {subprocess.py:106} INFO - 26/05/09 15:26:16 INFO MapOutputTrackerMasterEndpoint: MapOutputTrackerMasterEndpoint stopped!
+[2026-05-09T15:26:16.281+0000] {subprocess.py:106} INFO - 26/05/09 15:26:16 INFO MemoryStore: MemoryStore cleared
+[2026-05-09T15:26:16.281+0000] {subprocess.py:106} INFO - 26/05/09 15:26:16 INFO BlockManager: BlockManager stopped
+[2026-05-09T15:26:16.290+0000] {subprocess.py:106} INFO - 26/05/09 15:26:16 INFO BlockManagerMaster: BlockManagerMaster stopped
+[2026-05-09T15:26:16.293+0000] {subprocess.py:106} INFO - 26/05/09 15:26:16 INFO OutputCommitCoordinator$OutputCommitCoordinatorEndpoint: OutputCommitCoordinator stopped!
+[2026-05-09T15:26:16.306+0000] {subprocess.py:106} INFO - 26/05/09 15:26:16 INFO SparkContext: Successfully stopped SparkContext
+[2026-05-09T15:26:16.307+0000] {subprocess.py:106} INFO - 26/05/09 15:26:16 INFO ShutdownHookManager: Shutdown hook called
+[2026-05-09T15:26:16.308+0000] {subprocess.py:106} INFO - 26/05/09 15:26:16 INFO ShutdownHookManager: Deleting directory /tmp/spark-e8cbc397-353d-4e3f-9fc9-eb70e5b3fb83/pyspark-10b8f2d4-ec66-42a1-bd88-1ee37e2a4970
+[2026-05-09T15:26:16.313+0000] {subprocess.py:106} INFO - 26/05/09 15:26:16 INFO ShutdownHookManager: Deleting directory /tmp/spark-f118f106-3296-410b-9d71-abee459fc432
+[2026-05-09T15:26:16.320+0000] {subprocess.py:106} INFO - 26/05/09 15:26:16 INFO ShutdownHookManager: Deleting directory /tmp/spark-e8cbc397-353d-4e3f-9fc9-eb70e5b3fb83
+[2026-05-09T15:26:16.410+0000] {subprocess.py:110} INFO - Command exited with return code 1
+[2026-05-09T15:26:16.430+0000] {taskinstance.py:3311} ERROR - Task failed with exception
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 767, in _execute_task
+    result = _execute_callable(context=context, **execute_callable_kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 733, in _execute_callable
+    return ExecutionCallableRunner(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/utils/operator_helpers.py", line 252, in run
+    return self.func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/baseoperator.py", line 422, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/operators/bash.py", line 276, in execute
+    raise AirflowException(
+airflow.exceptions.AirflowException: Bash command failed. The command returned a non-zero exit code 1.
+[2026-05-09T15:26:16.443+0000] {taskinstance.py:1225} INFO - Marking task as UP_FOR_RETRY. dag_id=etl_pipeline_3_stage, task_id=extract_local_to_hdfs, run_id=manual__2026-05-09T15:26:01.453097+00:00, execution_date=20260509T152601, start_date=20260509T152606, end_date=20260509T152616
+[2026-05-09T15:26:16.468+0000] {taskinstance.py:340} INFO - ::group::Post task execution logs
+[2026-05-09T15:26:16.469+0000] {standard_task_runner.py:124} ERROR - Failed to execute job 428 for task extract_local_to_hdfs (Bash command failed. The command returned a non-zero exit code 1.; 423)
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/task/task_runner/standard_task_runner.py", line 117, in _start_by_fork
+    ret = args.func(args, dag=self.dag)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/cli/cli_config.py", line 49, in command
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/utils/cli.py", line 116, in wrapper
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/cli/commands/task_command.py", line 483, in task_run
+    task_return_code = _run_task_by_selected_method(args, _dag, ti)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/cli/commands/task_command.py", line 256, in _run_task_by_selected_method
+    return _run_raw_task(args, ti)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/cli/commands/task_command.py", line 341, in _run_raw_task
+    return ti._run_raw_task(
+           ^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/utils/session.py", line 97, in wrapper
+    return func(*args, session=session, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 3005, in _run_raw_task
+    return _run_raw_task(
+           ^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 273, in _run_raw_task
+    TaskInstance._execute_task_with_callbacks(
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 3159, in _execute_task_with_callbacks
+    result = self._execute_task(context, task_orig)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 3183, in _execute_task
+    return _execute_task(self, context, task_orig)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 767, in _execute_task
+    result = _execute_callable(context=context, **execute_callable_kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 733, in _execute_callable
+    return ExecutionCallableRunner(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/utils/operator_helpers.py", line 252, in run
+    return self.func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/baseoperator.py", line 422, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/operators/bash.py", line 276, in execute
+    raise AirflowException(
+airflow.exceptions.AirflowException: Bash command failed. The command returned a non-zero exit code 1.
+[2026-05-09T15:26:16.520+0000] {local_task_job_runner.py:266} INFO - Task exited with return code 1
+[2026-05-09T15:26:16.559+0000] {taskinstance.py:3895} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2026-05-09T15:26:16.562+0000] {local_task_job_runner.py:245} INFO - ::endgroup::

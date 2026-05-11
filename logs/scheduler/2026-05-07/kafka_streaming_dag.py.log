@@ -1,0 +1,658 @@
+[2026-05-07T00:04:57.262+0000] {processor.py:186} INFO - Started process (PID=4683) to work on /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:04:57.272+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/kafka_streaming_dag.py for tasks to queue
+[2026-05-07T00:04:57.313+0000] {logging_mixin.py:190} INFO - [2026-05-07T00:04:57.312+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:04:57.411+0000] {logging_mixin.py:190} INFO - [2026-05-07T00:04:57.388+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/kafka_streaming_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_streaming_dag.py", line 4, in <module>
+    from airflow.providers.apache.spark.operators.spark_submit import SparkSubmitOperator
+ModuleNotFoundError: No module named 'airflow.providers.apache'
+[2026-05-07T00:04:57.443+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:04:57.536+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/kafka_streaming_dag.py took 0.303 seconds
+[2026-05-07T00:24:49.985+0000] {processor.py:186} INFO - Started process (PID=4693) to work on /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:24:49.986+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/kafka_streaming_dag.py for tasks to queue
+[2026-05-07T00:24:49.991+0000] {logging_mixin.py:190} INFO - [2026-05-07T00:24:49.990+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:24:50.012+0000] {logging_mixin.py:190} INFO - [2026-05-07T00:24:50.006+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/kafka_streaming_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_streaming_dag.py", line 4, in <module>
+    from airflow.providers.apache.spark.operators.spark_submit import SparkSubmitOperator
+ModuleNotFoundError: No module named 'airflow.providers.apache'
+[2026-05-07T00:24:50.023+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:24:50.067+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/kafka_streaming_dag.py took 0.089 seconds
+[2026-05-07T00:25:20.297+0000] {processor.py:186} INFO - Started process (PID=4709) to work on /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:25:20.299+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/kafka_streaming_dag.py for tasks to queue
+[2026-05-07T00:25:20.302+0000] {logging_mixin.py:190} INFO - [2026-05-07T00:25:20.301+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:25:20.318+0000] {logging_mixin.py:190} INFO - [2026-05-07T00:25:20.314+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/kafka_streaming_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_streaming_dag.py", line 4, in <module>
+    from airflow.providers.apache.spark.operators.spark_submit import SparkSubmitOperator
+ModuleNotFoundError: No module named 'airflow.providers.apache'
+[2026-05-07T00:25:20.320+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:25:20.403+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/kafka_streaming_dag.py took 0.114 seconds
+[2026-05-07T00:25:50.663+0000] {processor.py:186} INFO - Started process (PID=4725) to work on /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:25:50.664+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/kafka_streaming_dag.py for tasks to queue
+[2026-05-07T00:25:50.667+0000] {logging_mixin.py:190} INFO - [2026-05-07T00:25:50.667+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:25:50.682+0000] {logging_mixin.py:190} INFO - [2026-05-07T00:25:50.678+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/kafka_streaming_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_streaming_dag.py", line 4, in <module>
+    from airflow.providers.apache.spark.operators.spark_submit import SparkSubmitOperator
+ModuleNotFoundError: No module named 'airflow.providers.apache'
+[2026-05-07T00:25:50.684+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:25:50.713+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/kafka_streaming_dag.py took 0.056 seconds
+[2026-05-07T00:26:21.073+0000] {processor.py:186} INFO - Started process (PID=4741) to work on /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:26:21.075+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/kafka_streaming_dag.py for tasks to queue
+[2026-05-07T00:26:21.077+0000] {logging_mixin.py:190} INFO - [2026-05-07T00:26:21.077+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:26:21.093+0000] {logging_mixin.py:190} INFO - [2026-05-07T00:26:21.088+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/kafka_streaming_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_streaming_dag.py", line 4, in <module>
+    from airflow.providers.apache.spark.operators.spark_submit import SparkSubmitOperator
+ModuleNotFoundError: No module named 'airflow.providers.apache'
+[2026-05-07T00:26:21.095+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:26:21.124+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/kafka_streaming_dag.py took 0.057 seconds
+[2026-05-07T00:26:51.478+0000] {processor.py:186} INFO - Started process (PID=4757) to work on /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:26:51.479+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/kafka_streaming_dag.py for tasks to queue
+[2026-05-07T00:26:51.481+0000] {logging_mixin.py:190} INFO - [2026-05-07T00:26:51.481+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:26:51.495+0000] {logging_mixin.py:190} INFO - [2026-05-07T00:26:51.492+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/kafka_streaming_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_streaming_dag.py", line 4, in <module>
+    from airflow.providers.apache.spark.operators.spark_submit import SparkSubmitOperator
+ModuleNotFoundError: No module named 'airflow.providers.apache'
+[2026-05-07T00:26:51.497+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:26:51.518+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/kafka_streaming_dag.py took 0.047 seconds
+[2026-05-07T00:27:21.781+0000] {processor.py:186} INFO - Started process (PID=4773) to work on /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:27:21.782+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/kafka_streaming_dag.py for tasks to queue
+[2026-05-07T00:27:21.785+0000] {logging_mixin.py:190} INFO - [2026-05-07T00:27:21.784+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:27:21.802+0000] {logging_mixin.py:190} INFO - [2026-05-07T00:27:21.798+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/kafka_streaming_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_streaming_dag.py", line 4, in <module>
+    from airflow.providers.apache.spark.operators.spark_submit import SparkSubmitOperator
+ModuleNotFoundError: No module named 'airflow.providers.apache'
+[2026-05-07T00:27:21.804+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:27:21.828+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/kafka_streaming_dag.py took 0.056 seconds
+[2026-05-07T00:27:52.127+0000] {processor.py:186} INFO - Started process (PID=4789) to work on /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:27:52.128+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/kafka_streaming_dag.py for tasks to queue
+[2026-05-07T00:27:52.131+0000] {logging_mixin.py:190} INFO - [2026-05-07T00:27:52.131+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:27:52.145+0000] {logging_mixin.py:190} INFO - [2026-05-07T00:27:52.141+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/kafka_streaming_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_streaming_dag.py", line 4, in <module>
+    from airflow.providers.apache.spark.operators.spark_submit import SparkSubmitOperator
+ModuleNotFoundError: No module named 'airflow.providers.apache'
+[2026-05-07T00:27:52.146+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:27:52.164+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/kafka_streaming_dag.py took 0.044 seconds
+[2026-05-07T00:28:22.512+0000] {processor.py:186} INFO - Started process (PID=4805) to work on /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:28:22.513+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/kafka_streaming_dag.py for tasks to queue
+[2026-05-07T00:28:22.516+0000] {logging_mixin.py:190} INFO - [2026-05-07T00:28:22.515+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:28:22.529+0000] {logging_mixin.py:190} INFO - [2026-05-07T00:28:22.526+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/kafka_streaming_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_streaming_dag.py", line 4, in <module>
+    from airflow.providers.apache.spark.operators.spark_submit import SparkSubmitOperator
+ModuleNotFoundError: No module named 'airflow.providers.apache'
+[2026-05-07T00:28:22.530+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:28:22.583+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/kafka_streaming_dag.py took 0.078 seconds
+[2026-05-07T00:28:52.974+0000] {processor.py:186} INFO - Started process (PID=4821) to work on /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:28:52.975+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/kafka_streaming_dag.py for tasks to queue
+[2026-05-07T00:28:52.978+0000] {logging_mixin.py:190} INFO - [2026-05-07T00:28:52.977+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:28:52.991+0000] {logging_mixin.py:190} INFO - [2026-05-07T00:28:52.988+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/kafka_streaming_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_streaming_dag.py", line 4, in <module>
+    from airflow.providers.apache.spark.operators.spark_submit import SparkSubmitOperator
+ModuleNotFoundError: No module named 'airflow.providers.apache'
+[2026-05-07T00:28:52.992+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:28:53.009+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/kafka_streaming_dag.py took 0.042 seconds
+[2026-05-07T00:29:23.349+0000] {processor.py:186} INFO - Started process (PID=4837) to work on /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:29:23.350+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/kafka_streaming_dag.py for tasks to queue
+[2026-05-07T00:29:23.357+0000] {logging_mixin.py:190} INFO - [2026-05-07T00:29:23.357+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:29:23.379+0000] {logging_mixin.py:190} INFO - [2026-05-07T00:29:23.369+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/kafka_streaming_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_streaming_dag.py", line 4, in <module>
+    from airflow.providers.apache.spark.operators.spark_submit import SparkSubmitOperator
+ModuleNotFoundError: No module named 'airflow.providers.apache'
+[2026-05-07T00:29:23.381+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:29:23.411+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/kafka_streaming_dag.py took 0.070 seconds
+[2026-05-07T00:29:53.735+0000] {processor.py:186} INFO - Started process (PID=4853) to work on /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:29:53.736+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/kafka_streaming_dag.py for tasks to queue
+[2026-05-07T00:29:53.739+0000] {logging_mixin.py:190} INFO - [2026-05-07T00:29:53.738+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:29:53.752+0000] {logging_mixin.py:190} INFO - [2026-05-07T00:29:53.749+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/kafka_streaming_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_streaming_dag.py", line 4, in <module>
+    from airflow.providers.apache.spark.operators.spark_submit import SparkSubmitOperator
+ModuleNotFoundError: No module named 'airflow.providers.apache'
+[2026-05-07T00:29:53.754+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:29:53.772+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/kafka_streaming_dag.py took 0.043 seconds
+[2026-05-07T00:30:24.068+0000] {processor.py:186} INFO - Started process (PID=4869) to work on /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:30:24.069+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/kafka_streaming_dag.py for tasks to queue
+[2026-05-07T00:30:24.072+0000] {logging_mixin.py:190} INFO - [2026-05-07T00:30:24.071+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:30:24.085+0000] {logging_mixin.py:190} INFO - [2026-05-07T00:30:24.082+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/kafka_streaming_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_streaming_dag.py", line 4, in <module>
+    from airflow.providers.apache.spark.operators.spark_submit import SparkSubmitOperator
+ModuleNotFoundError: No module named 'airflow.providers.apache'
+[2026-05-07T00:30:24.087+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:30:24.105+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/kafka_streaming_dag.py took 0.045 seconds
+[2026-05-07T00:30:54.383+0000] {processor.py:186} INFO - Started process (PID=4885) to work on /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:30:54.384+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/kafka_streaming_dag.py for tasks to queue
+[2026-05-07T00:30:54.387+0000] {logging_mixin.py:190} INFO - [2026-05-07T00:30:54.386+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:30:54.400+0000] {logging_mixin.py:190} INFO - [2026-05-07T00:30:54.397+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/kafka_streaming_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_streaming_dag.py", line 4, in <module>
+    from airflow.providers.apache.spark.operators.spark_submit import SparkSubmitOperator
+ModuleNotFoundError: No module named 'airflow.providers.apache'
+[2026-05-07T00:30:54.402+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:30:54.420+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/kafka_streaming_dag.py took 0.044 seconds
+[2026-05-07T00:31:24.814+0000] {processor.py:186} INFO - Started process (PID=4901) to work on /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:31:24.815+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/kafka_streaming_dag.py for tasks to queue
+[2026-05-07T00:31:24.818+0000] {logging_mixin.py:190} INFO - [2026-05-07T00:31:24.817+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:31:24.834+0000] {logging_mixin.py:190} INFO - [2026-05-07T00:31:24.830+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/kafka_streaming_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_streaming_dag.py", line 4, in <module>
+    from airflow.providers.apache.spark.operators.spark_submit import SparkSubmitOperator
+ModuleNotFoundError: No module named 'airflow.providers.apache'
+[2026-05-07T00:31:24.835+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:31:24.854+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/kafka_streaming_dag.py took 0.048 seconds
+[2026-05-07T00:31:55.184+0000] {processor.py:186} INFO - Started process (PID=4917) to work on /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:31:55.186+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/kafka_streaming_dag.py for tasks to queue
+[2026-05-07T00:31:55.190+0000] {logging_mixin.py:190} INFO - [2026-05-07T00:31:55.189+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:31:55.218+0000] {logging_mixin.py:190} INFO - [2026-05-07T00:31:55.212+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/kafka_streaming_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_streaming_dag.py", line 4, in <module>
+    from airflow.providers.apache.spark.operators.spark_submit import SparkSubmitOperator
+ModuleNotFoundError: No module named 'airflow.providers.apache'
+[2026-05-07T00:31:55.221+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:31:55.242+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/kafka_streaming_dag.py took 0.071 seconds
+[2026-05-07T00:32:25.551+0000] {processor.py:186} INFO - Started process (PID=4934) to work on /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:32:25.552+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/kafka_streaming_dag.py for tasks to queue
+[2026-05-07T00:32:25.555+0000] {logging_mixin.py:190} INFO - [2026-05-07T00:32:25.555+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:32:25.575+0000] {logging_mixin.py:190} INFO - [2026-05-07T00:32:25.572+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/kafka_streaming_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_streaming_dag.py", line 4, in <module>
+    from airflow.providers.apache.spark.operators.spark_submit import SparkSubmitOperator
+ModuleNotFoundError: No module named 'airflow.providers.apache'
+[2026-05-07T00:32:25.577+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:32:25.679+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/kafka_streaming_dag.py took 0.134 seconds
+[2026-05-07T00:32:56.034+0000] {processor.py:186} INFO - Started process (PID=4950) to work on /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:32:56.035+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/kafka_streaming_dag.py for tasks to queue
+[2026-05-07T00:32:56.038+0000] {logging_mixin.py:190} INFO - [2026-05-07T00:32:56.037+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:32:56.052+0000] {logging_mixin.py:190} INFO - [2026-05-07T00:32:56.048+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/kafka_streaming_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_streaming_dag.py", line 4, in <module>
+    from airflow.providers.apache.spark.operators.spark_submit import SparkSubmitOperator
+ModuleNotFoundError: No module named 'airflow.providers.apache'
+[2026-05-07T00:32:56.053+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:32:56.135+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/kafka_streaming_dag.py took 0.107 seconds
+[2026-05-07T00:33:26.504+0000] {processor.py:186} INFO - Started process (PID=4966) to work on /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:33:26.506+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/kafka_streaming_dag.py for tasks to queue
+[2026-05-07T00:33:26.509+0000] {logging_mixin.py:190} INFO - [2026-05-07T00:33:26.508+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:33:26.524+0000] {logging_mixin.py:190} INFO - [2026-05-07T00:33:26.521+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/kafka_streaming_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_streaming_dag.py", line 4, in <module>
+    from airflow.providers.apache.spark.operators.spark_submit import SparkSubmitOperator
+ModuleNotFoundError: No module named 'airflow.providers.apache'
+[2026-05-07T00:33:26.526+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:33:26.609+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/kafka_streaming_dag.py took 0.114 seconds
+[2026-05-07T00:33:56.970+0000] {processor.py:186} INFO - Started process (PID=4982) to work on /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:33:56.972+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/kafka_streaming_dag.py for tasks to queue
+[2026-05-07T00:33:56.978+0000] {logging_mixin.py:190} INFO - [2026-05-07T00:33:56.977+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:33:56.998+0000] {logging_mixin.py:190} INFO - [2026-05-07T00:33:56.994+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/kafka_streaming_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_streaming_dag.py", line 4, in <module>
+    from airflow.providers.apache.spark.operators.spark_submit import SparkSubmitOperator
+ModuleNotFoundError: No module named 'airflow.providers.apache'
+[2026-05-07T00:33:56.999+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:33:57.029+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/kafka_streaming_dag.py took 0.071 seconds
+[2026-05-07T00:34:27.340+0000] {processor.py:186} INFO - Started process (PID=4998) to work on /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:34:27.341+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/kafka_streaming_dag.py for tasks to queue
+[2026-05-07T00:34:27.343+0000] {logging_mixin.py:190} INFO - [2026-05-07T00:34:27.343+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:34:27.359+0000] {logging_mixin.py:190} INFO - [2026-05-07T00:34:27.355+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/kafka_streaming_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_streaming_dag.py", line 4, in <module>
+    from airflow.providers.apache.spark.operators.spark_submit import SparkSubmitOperator
+ModuleNotFoundError: No module named 'airflow.providers.apache'
+[2026-05-07T00:34:27.360+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:34:27.441+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/kafka_streaming_dag.py took 0.108 seconds
+[2026-05-07T00:34:57.735+0000] {processor.py:186} INFO - Started process (PID=5014) to work on /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:34:57.737+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/kafka_streaming_dag.py for tasks to queue
+[2026-05-07T00:34:57.745+0000] {logging_mixin.py:190} INFO - [2026-05-07T00:34:57.745+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:34:57.763+0000] {logging_mixin.py:190} INFO - [2026-05-07T00:34:57.759+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/kafka_streaming_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_streaming_dag.py", line 4, in <module>
+    from airflow.providers.apache.spark.operators.spark_submit import SparkSubmitOperator
+ModuleNotFoundError: No module named 'airflow.providers.apache'
+[2026-05-07T00:34:57.764+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:34:57.855+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/kafka_streaming_dag.py took 0.130 seconds
+[2026-05-07T00:35:28.131+0000] {processor.py:186} INFO - Started process (PID=5030) to work on /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:35:28.133+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/kafka_streaming_dag.py for tasks to queue
+[2026-05-07T00:35:28.136+0000] {logging_mixin.py:190} INFO - [2026-05-07T00:35:28.136+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:35:28.151+0000] {logging_mixin.py:190} INFO - [2026-05-07T00:35:28.148+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/kafka_streaming_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_streaming_dag.py", line 4, in <module>
+    from airflow.providers.apache.spark.operators.spark_submit import SparkSubmitOperator
+ModuleNotFoundError: No module named 'airflow.providers.apache'
+[2026-05-07T00:35:28.218+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:35:28.273+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/kafka_streaming_dag.py took 0.148 seconds
+[2026-05-07T00:35:58.591+0000] {processor.py:186} INFO - Started process (PID=5047) to work on /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:35:58.592+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/kafka_streaming_dag.py for tasks to queue
+[2026-05-07T00:35:58.595+0000] {logging_mixin.py:190} INFO - [2026-05-07T00:35:58.594+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:35:58.609+0000] {logging_mixin.py:190} INFO - [2026-05-07T00:35:58.605+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/kafka_streaming_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_streaming_dag.py", line 4, in <module>
+    from airflow.providers.apache.spark.operators.spark_submit import SparkSubmitOperator
+ModuleNotFoundError: No module named 'airflow.providers.apache'
+[2026-05-07T00:35:58.610+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:35:58.690+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/kafka_streaming_dag.py took 0.106 seconds
+[2026-05-07T00:36:29.025+0000] {processor.py:186} INFO - Started process (PID=5063) to work on /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:36:29.026+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/kafka_streaming_dag.py for tasks to queue
+[2026-05-07T00:36:29.029+0000] {logging_mixin.py:190} INFO - [2026-05-07T00:36:29.028+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:36:29.045+0000] {logging_mixin.py:190} INFO - [2026-05-07T00:36:29.041+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/kafka_streaming_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_streaming_dag.py", line 4, in <module>
+    from airflow.providers.apache.spark.operators.spark_submit import SparkSubmitOperator
+ModuleNotFoundError: No module named 'airflow.providers.apache'
+[2026-05-07T00:36:29.046+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:36:29.095+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/kafka_streaming_dag.py took 0.078 seconds
+[2026-05-07T00:36:59.299+0000] {processor.py:186} INFO - Started process (PID=5079) to work on /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:36:59.301+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/kafka_streaming_dag.py for tasks to queue
+[2026-05-07T00:36:59.304+0000] {logging_mixin.py:190} INFO - [2026-05-07T00:36:59.303+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:36:59.318+0000] {logging_mixin.py:190} INFO - [2026-05-07T00:36:59.314+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/kafka_streaming_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_streaming_dag.py", line 4, in <module>
+    from airflow.providers.apache.spark.operators.spark_submit import SparkSubmitOperator
+ModuleNotFoundError: No module named 'airflow.providers.apache'
+[2026-05-07T00:36:59.319+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:36:59.396+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/kafka_streaming_dag.py took 0.104 seconds
+[2026-05-07T00:37:29.694+0000] {processor.py:186} INFO - Started process (PID=5095) to work on /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:37:29.695+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/kafka_streaming_dag.py for tasks to queue
+[2026-05-07T00:37:29.698+0000] {logging_mixin.py:190} INFO - [2026-05-07T00:37:29.697+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:37:29.712+0000] {logging_mixin.py:190} INFO - [2026-05-07T00:37:29.708+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/kafka_streaming_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_streaming_dag.py", line 4, in <module>
+    from airflow.providers.apache.spark.operators.spark_submit import SparkSubmitOperator
+ModuleNotFoundError: No module named 'airflow.providers.apache'
+[2026-05-07T00:37:29.714+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:37:29.737+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/kafka_streaming_dag.py took 0.049 seconds
+[2026-05-07T00:38:00.082+0000] {processor.py:186} INFO - Started process (PID=5111) to work on /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:38:00.083+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/kafka_streaming_dag.py for tasks to queue
+[2026-05-07T00:38:00.086+0000] {logging_mixin.py:190} INFO - [2026-05-07T00:38:00.086+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:38:00.102+0000] {logging_mixin.py:190} INFO - [2026-05-07T00:38:00.098+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/kafka_streaming_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_streaming_dag.py", line 4, in <module>
+    from airflow.providers.apache.spark.operators.spark_submit import SparkSubmitOperator
+ModuleNotFoundError: No module named 'airflow.providers.apache'
+[2026-05-07T00:38:00.103+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:38:00.182+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/kafka_streaming_dag.py took 0.110 seconds
+[2026-05-07T00:38:30.481+0000] {processor.py:186} INFO - Started process (PID=5127) to work on /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:38:30.482+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/kafka_streaming_dag.py for tasks to queue
+[2026-05-07T00:38:30.485+0000] {logging_mixin.py:190} INFO - [2026-05-07T00:38:30.484+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:38:30.498+0000] {logging_mixin.py:190} INFO - [2026-05-07T00:38:30.495+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/kafka_streaming_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_streaming_dag.py", line 4, in <module>
+    from airflow.providers.apache.spark.operators.spark_submit import SparkSubmitOperator
+ModuleNotFoundError: No module named 'airflow.providers.apache'
+[2026-05-07T00:38:30.499+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:38:30.524+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/kafka_streaming_dag.py took 0.050 seconds
+[2026-05-07T00:39:00.871+0000] {processor.py:186} INFO - Started process (PID=5143) to work on /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:39:00.872+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/kafka_streaming_dag.py for tasks to queue
+[2026-05-07T00:39:00.874+0000] {logging_mixin.py:190} INFO - [2026-05-07T00:39:00.874+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:39:00.892+0000] {logging_mixin.py:190} INFO - [2026-05-07T00:39:00.889+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/kafka_streaming_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_streaming_dag.py", line 4, in <module>
+    from airflow.providers.apache.spark.operators.spark_submit import SparkSubmitOperator
+ModuleNotFoundError: No module named 'airflow.providers.apache'
+[2026-05-07T00:39:00.893+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:39:00.995+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/kafka_streaming_dag.py took 0.132 seconds
+[2026-05-07T00:39:31.309+0000] {processor.py:186} INFO - Started process (PID=5159) to work on /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:39:31.310+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/kafka_streaming_dag.py for tasks to queue
+[2026-05-07T00:39:31.312+0000] {logging_mixin.py:190} INFO - [2026-05-07T00:39:31.312+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:39:31.326+0000] {logging_mixin.py:190} INFO - [2026-05-07T00:39:31.322+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/kafka_streaming_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_streaming_dag.py", line 4, in <module>
+    from airflow.providers.apache.spark.operators.spark_submit import SparkSubmitOperator
+ModuleNotFoundError: No module named 'airflow.providers.apache'
+[2026-05-07T00:39:31.327+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:39:31.348+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/kafka_streaming_dag.py took 0.046 seconds
+[2026-05-07T00:40:01.605+0000] {processor.py:186} INFO - Started process (PID=5175) to work on /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:40:01.606+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/kafka_streaming_dag.py for tasks to queue
+[2026-05-07T00:40:01.608+0000] {logging_mixin.py:190} INFO - [2026-05-07T00:40:01.608+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:40:01.626+0000] {logging_mixin.py:190} INFO - [2026-05-07T00:40:01.620+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/kafka_streaming_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_streaming_dag.py", line 4, in <module>
+    from airflow.providers.apache.spark.operators.spark_submit import SparkSubmitOperator
+ModuleNotFoundError: No module named 'airflow.providers.apache'
+[2026-05-07T00:40:01.627+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:40:01.660+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/kafka_streaming_dag.py took 0.063 seconds
+[2026-05-07T00:40:31.992+0000] {processor.py:186} INFO - Started process (PID=5191) to work on /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:40:31.993+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/kafka_streaming_dag.py for tasks to queue
+[2026-05-07T00:40:31.996+0000] {logging_mixin.py:190} INFO - [2026-05-07T00:40:31.995+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:40:32.011+0000] {logging_mixin.py:190} INFO - [2026-05-07T00:40:32.007+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/kafka_streaming_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_streaming_dag.py", line 4, in <module>
+    from airflow.providers.apache.spark.operators.spark_submit import SparkSubmitOperator
+ModuleNotFoundError: No module named 'airflow.providers.apache'
+[2026-05-07T00:40:32.012+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:40:32.029+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/kafka_streaming_dag.py took 0.043 seconds
+[2026-05-07T00:41:02.337+0000] {processor.py:186} INFO - Started process (PID=5207) to work on /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:41:02.338+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/kafka_streaming_dag.py for tasks to queue
+[2026-05-07T00:41:02.342+0000] {logging_mixin.py:190} INFO - [2026-05-07T00:41:02.342+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:41:02.357+0000] {logging_mixin.py:190} INFO - [2026-05-07T00:41:02.353+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/kafka_streaming_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_streaming_dag.py", line 4, in <module>
+    from airflow.providers.apache.spark.operators.spark_submit import SparkSubmitOperator
+ModuleNotFoundError: No module named 'airflow.providers.apache'
+[2026-05-07T00:41:02.358+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:41:02.379+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/kafka_streaming_dag.py took 0.051 seconds
+[2026-05-07T00:41:32.735+0000] {processor.py:186} INFO - Started process (PID=5229) to work on /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:41:32.736+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/kafka_streaming_dag.py for tasks to queue
+[2026-05-07T00:41:32.739+0000] {logging_mixin.py:190} INFO - [2026-05-07T00:41:32.739+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:41:32.755+0000] {logging_mixin.py:190} INFO - [2026-05-07T00:41:32.752+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/kafka_streaming_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_streaming_dag.py", line 4, in <module>
+    from airflow.providers.apache.spark.operators.spark_submit import SparkSubmitOperator
+ModuleNotFoundError: No module named 'airflow.providers.apache'
+[2026-05-07T00:41:32.757+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:41:32.775+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/kafka_streaming_dag.py took 0.046 seconds
+[2026-05-07T00:42:03.136+0000] {processor.py:186} INFO - Started process (PID=5245) to work on /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:42:03.137+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/kafka_streaming_dag.py for tasks to queue
+[2026-05-07T00:42:03.140+0000] {logging_mixin.py:190} INFO - [2026-05-07T00:42:03.139+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:42:03.153+0000] {logging_mixin.py:190} INFO - [2026-05-07T00:42:03.150+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/kafka_streaming_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_streaming_dag.py", line 4, in <module>
+    from airflow.providers.apache.spark.operators.spark_submit import SparkSubmitOperator
+ModuleNotFoundError: No module named 'airflow.providers.apache'
+[2026-05-07T00:42:03.160+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:42:03.215+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/kafka_streaming_dag.py took 0.085 seconds
+[2026-05-07T00:42:33.606+0000] {processor.py:186} INFO - Started process (PID=5261) to work on /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:42:33.607+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/kafka_streaming_dag.py for tasks to queue
+[2026-05-07T00:42:33.609+0000] {logging_mixin.py:190} INFO - [2026-05-07T00:42:33.609+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:42:33.623+0000] {logging_mixin.py:190} INFO - [2026-05-07T00:42:33.620+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/kafka_streaming_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_streaming_dag.py", line 4, in <module>
+    from airflow.providers.apache.spark.operators.spark_submit import SparkSubmitOperator
+ModuleNotFoundError: No module named 'airflow.providers.apache'
+[2026-05-07T00:42:33.624+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:42:33.648+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/kafka_streaming_dag.py took 0.049 seconds
+[2026-05-07T00:43:04.047+0000] {processor.py:186} INFO - Started process (PID=5277) to work on /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:43:04.048+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/kafka_streaming_dag.py for tasks to queue
+[2026-05-07T00:43:04.051+0000] {logging_mixin.py:190} INFO - [2026-05-07T00:43:04.050+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:43:04.064+0000] {logging_mixin.py:190} INFO - [2026-05-07T00:43:04.061+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/kafka_streaming_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_streaming_dag.py", line 4, in <module>
+    from airflow.providers.apache.spark.operators.spark_submit import SparkSubmitOperator
+ModuleNotFoundError: No module named 'airflow.providers.apache'
+[2026-05-07T00:43:04.065+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:43:04.084+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/kafka_streaming_dag.py took 0.043 seconds
+[2026-05-07T00:43:34.402+0000] {processor.py:186} INFO - Started process (PID=5293) to work on /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:43:34.404+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/kafka_streaming_dag.py for tasks to queue
+[2026-05-07T00:43:34.408+0000] {logging_mixin.py:190} INFO - [2026-05-07T00:43:34.408+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:43:34.425+0000] {logging_mixin.py:190} INFO - [2026-05-07T00:43:34.421+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/kafka_streaming_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_streaming_dag.py", line 4, in <module>
+    from airflow.providers.apache.spark.operators.spark_submit import SparkSubmitOperator
+ModuleNotFoundError: No module named 'airflow.providers.apache'
+[2026-05-07T00:43:34.426+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:43:34.508+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/kafka_streaming_dag.py took 0.115 seconds
+[2026-05-07T00:44:04.854+0000] {processor.py:186} INFO - Started process (PID=5309) to work on /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:44:04.855+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/kafka_streaming_dag.py for tasks to queue
+[2026-05-07T00:44:04.857+0000] {logging_mixin.py:190} INFO - [2026-05-07T00:44:04.857+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:44:04.873+0000] {logging_mixin.py:190} INFO - [2026-05-07T00:44:04.869+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/kafka_streaming_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_streaming_dag.py", line 4, in <module>
+    from airflow.providers.apache.spark.operators.spark_submit import SparkSubmitOperator
+ModuleNotFoundError: No module named 'airflow.providers.apache'
+[2026-05-07T00:44:04.875+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:44:04.894+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/kafka_streaming_dag.py took 0.047 seconds
+[2026-05-07T00:44:35.260+0000] {processor.py:186} INFO - Started process (PID=5325) to work on /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:44:35.261+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/kafka_streaming_dag.py for tasks to queue
+[2026-05-07T00:44:35.263+0000] {logging_mixin.py:190} INFO - [2026-05-07T00:44:35.263+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:44:35.278+0000] {logging_mixin.py:190} INFO - [2026-05-07T00:44:35.274+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/kafka_streaming_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_streaming_dag.py", line 4, in <module>
+    from airflow.providers.apache.spark.operators.spark_submit import SparkSubmitOperator
+ModuleNotFoundError: No module named 'airflow.providers.apache'
+[2026-05-07T00:44:35.279+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:44:35.296+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/kafka_streaming_dag.py took 0.043 seconds
+[2026-05-07T00:45:05.611+0000] {processor.py:186} INFO - Started process (PID=5341) to work on /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:45:05.612+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/kafka_streaming_dag.py for tasks to queue
+[2026-05-07T00:45:05.617+0000] {logging_mixin.py:190} INFO - [2026-05-07T00:45:05.616+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:45:05.632+0000] {logging_mixin.py:190} INFO - [2026-05-07T00:45:05.629+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/kafka_streaming_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_streaming_dag.py", line 4, in <module>
+    from airflow.providers.apache.spark.operators.spark_submit import SparkSubmitOperator
+ModuleNotFoundError: No module named 'airflow.providers.apache'
+[2026-05-07T00:45:05.634+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:45:05.713+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/kafka_streaming_dag.py took 0.114 seconds
+[2026-05-07T00:45:36.031+0000] {processor.py:186} INFO - Started process (PID=5357) to work on /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:45:36.033+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/kafka_streaming_dag.py for tasks to queue
+[2026-05-07T00:45:36.035+0000] {logging_mixin.py:190} INFO - [2026-05-07T00:45:36.035+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:45:36.049+0000] {logging_mixin.py:190} INFO - [2026-05-07T00:45:36.045+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/kafka_streaming_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_streaming_dag.py", line 4, in <module>
+    from airflow.providers.apache.spark.operators.spark_submit import SparkSubmitOperator
+ModuleNotFoundError: No module named 'airflow.providers.apache'
+[2026-05-07T00:45:36.050+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:45:36.068+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/kafka_streaming_dag.py took 0.047 seconds
+[2026-05-07T00:46:06.391+0000] {processor.py:186} INFO - Started process (PID=5373) to work on /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:46:06.392+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/kafka_streaming_dag.py for tasks to queue
+[2026-05-07T00:46:06.394+0000] {logging_mixin.py:190} INFO - [2026-05-07T00:46:06.394+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:46:06.409+0000] {logging_mixin.py:190} INFO - [2026-05-07T00:46:06.405+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/kafka_streaming_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_streaming_dag.py", line 4, in <module>
+    from airflow.providers.apache.spark.operators.spark_submit import SparkSubmitOperator
+ModuleNotFoundError: No module named 'airflow.providers.apache'
+[2026-05-07T00:46:06.410+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:46:06.481+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/kafka_streaming_dag.py took 0.098 seconds
+[2026-05-07T00:46:36.837+0000] {processor.py:186} INFO - Started process (PID=5389) to work on /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:46:36.838+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/kafka_streaming_dag.py for tasks to queue
+[2026-05-07T00:46:36.841+0000] {logging_mixin.py:190} INFO - [2026-05-07T00:46:36.840+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:46:36.855+0000] {logging_mixin.py:190} INFO - [2026-05-07T00:46:36.852+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/kafka_streaming_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_streaming_dag.py", line 4, in <module>
+    from airflow.providers.apache.spark.operators.spark_submit import SparkSubmitOperator
+ModuleNotFoundError: No module named 'airflow.providers.apache'
+[2026-05-07T00:46:36.856+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:46:36.880+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/kafka_streaming_dag.py took 0.050 seconds
+[2026-05-07T00:47:07.181+0000] {processor.py:186} INFO - Started process (PID=5406) to work on /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:47:07.182+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/kafka_streaming_dag.py for tasks to queue
+[2026-05-07T00:47:07.185+0000] {logging_mixin.py:190} INFO - [2026-05-07T00:47:07.185+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:47:07.199+0000] {logging_mixin.py:190} INFO - [2026-05-07T00:47:07.196+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/kafka_streaming_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_streaming_dag.py", line 4, in <module>
+    from airflow.providers.apache.spark.operators.spark_submit import SparkSubmitOperator
+ModuleNotFoundError: No module named 'airflow.providers.apache'
+[2026-05-07T00:47:07.200+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:47:07.305+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/kafka_streaming_dag.py took 0.130 seconds
+[2026-05-07T00:47:37.685+0000] {processor.py:186} INFO - Started process (PID=5422) to work on /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:47:37.686+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/kafka_streaming_dag.py for tasks to queue
+[2026-05-07T00:47:37.689+0000] {logging_mixin.py:190} INFO - [2026-05-07T00:47:37.688+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:47:37.703+0000] {logging_mixin.py:190} INFO - [2026-05-07T00:47:37.700+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/kafka_streaming_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_streaming_dag.py", line 4, in <module>
+    from airflow.providers.apache.spark.operators.spark_submit import SparkSubmitOperator
+ModuleNotFoundError: No module named 'airflow.providers.apache'
+[2026-05-07T00:47:37.704+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_streaming_dag.py
+[2026-05-07T00:47:37.782+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/kafka_streaming_dag.py took 0.104 seconds
